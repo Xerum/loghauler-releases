@@ -27,6 +27,15 @@ der dann nicht zusätzlich laufen darf). Einmalig dort anmelden und unter „Wat
 Browser nach dem Zugriff auf das lokale Netzwerk, zulassen. Blueprints der letzten 14 Tage werden nachgetragen. Übersetzte oder
 durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. Der Tab „SCMDB“ zeigt Status und Liste.
 
+## Feed
+
+Der Tab „Feed“ zeigt jeden abgeschlossenen Auftrag als Karte: Dauer, Lohn, Ruf mit Balken, Aufstiege und Blueprints. Darüber
+stehen die Werte der Sitzung (Aufträge, Ruf und Lohn pro Stunde) und für jede Fraktion, was bis zum nächsten Rang fehlt.
+„Eigenes Fenster“ öffnet ein kleines Fenster, das über dem randlos laufenden Spiel bleibt.
+
+Mit eingerichteten Live-Daten (siehe unten) kommt der echte Kontostand dazu. Daran erkennt LogHauler auch, ob der Lohn in einer
+Gruppe geteilt oder bei einer Teillieferung gekürzt wurde, und rechnet den Ruf entsprechend.
+
 ## Ruf-Anzeige
 
 Der Tab „Ruf“ zeigt Stufe und Ruf je Fraktion und wie viel bis zur nächsten Stufe fehlt. Das Spiel gibt den Rufstand nicht
@@ -52,7 +61,7 @@ Bleibt die Anzeige auf „wartet“, die Option im Spiel einmal aus- und wieder 
 getrackten Auftrag und nicht alle Ziele; die Verträge kommen deshalb weiter aus dem `Game.log` und den Screenshots.
 
 **Datenschutz:** Die Live-Daten bleiben auf deinem PC und werden auch im Sync nicht geteilt. Die Passphrase liegt verschlüsselt in
-`data\telemetry.key`, Sprünge und Auftragsdaten als Notiz in `data\jumps.jsonl` und `data\contracts.jsonl`. „Ausschalten“ löscht
+`data\telemetry.key`, Sprünge und Auftragsdaten als Notiz in `data\jumps.jsonl` und `data\contracts.jsonl`, Kontostände in `data\money.jsonl`. „Ausschalten“ löscht
 die Passphrase, die Notizen kannst du jederzeit löschen.
 
 ## Was das Tool macht und was nicht
