@@ -18,7 +18,7 @@ Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Beim erst
 Windows SmartScreen warnt eventuell, weil die Exe nicht signiert ist: „Weitere Informationen“ → „Trotzdem ausführen“.
 
 Optionen (z. B. über eine Verknüpfung): `-Root "E:\StarCitizen\LIVE"` falls das Spiel nicht gefunden wird,
-`-NoAutoShot`, `-NoScmdb`, `-Port 8766`, `-NoBrowser`, `-RefreshUex`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
+`-NoAutoShot`, `-NoScmdb`, `-NoRep`, `-Port 8766`, `-NoBrowser`, `-RefreshUex`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
 
 ## Blueprints auf scmdb.net automatisch abhaken
 
@@ -26,6 +26,19 @@ LogHauler meldet erhaltene Blueprints an die geöffnete Seite [scmdb.net](https:
 der dann nicht zusätzlich laufen darf). Einmalig dort anmelden und unter „Watcher“ „Enable Watcher“ einschalten; fragt der
 Browser nach dem Zugriff auf das lokale Netzwerk, zulassen. Blueprints der letzten 14 Tage werden nachgetragen. Übersetzte oder
 durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. Der Tab „SCMDB“ zeigt Status und Liste.
+
+## Ruf-Anzeige
+
+Der Tab „Ruf“ zeigt Stufe und Ruf je Fraktion und wie viel bis zur nächsten Stufe fehlt. Das Spiel gibt den Rufstand nicht
+heraus, deshalb rechnet LogHauler ihn mit:
+
+1. Startwert: in der mobiGlas „REP“ öffnen, eine Fraktion anklicken, kurz warten, bis die Balken stehen, und „Druck“ drücken.
+   LogHauler liest Stufe und Balken aus dem Screenshot. Das geht nacheinander mit beliebig vielen Fraktionen.
+2. Danach zählt jeder abgeschlossene Auftrag aus dem `Game.log` dazu. Ein neuer Screenshot gleicht jederzeit wieder ab.
+
+Die Werte sind geschätzt, weil der Balken nur auf etwa 1–2 % genau lesbar ist. Die Erkennung braucht die englische
+Spieloberfläche und ist bisher nur mit 3440x1440 getestet; sonst lassen sich Stufe und Balken von Hand eintragen. Rufwerte und
+Stufen stammen aus den öffentlichen Daten von [SCMDB](https://github.com/KrovaxCode/SCMDB_DATA).
 
 ## Live-Daten aus dem Spiel (optional, ab Star Citizen 5.0)
 
@@ -48,7 +61,8 @@ die Passphrase, die Notizen kannst du jederzeit löschen.
   wird ins Spiel eingespeist.
 - Drückt direkt nach dem Annehmen eines Vertrags mit fehlenden Abholorten einmal „Druck“ (Screenshot im Spiel),
   nur wenn Star Citizen im Vordergrund ist. Abschalten mit `-NoAutoShot`.
-- Die Texterkennung läuft lokal über Windows. Netzwerk: UEX-API (Ortsdaten) und, nur im Sync-Modus,
+- Die Texterkennung läuft lokal über Windows. Netzwerk: UEX-API (Ortsdaten), GitHub (Auftragsdaten für die
+  Ruf-Anzeige, ca. 14 MB je Patch) und, nur im Sync-Modus,
   ntfy.sh (Ende-zu-Ende verschlüsselt).
 
 ## Sync (gemeinsam fliegen)
