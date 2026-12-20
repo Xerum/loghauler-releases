@@ -29,8 +29,9 @@ durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. De
 
 ## Feed
 
-Der Tab „Feed“ zeigt jeden abgeschlossenen Auftrag als Karte: Dauer, Lohn, Ruf mit Balken, Aufstiege und Blueprints. Darüber
-stehen die Werte der Sitzung (Aufträge, Ruf und Lohn pro Stunde) und für jede Fraktion, was bis zum nächsten Rang fehlt.
+Der Tab „Feed“ ist ein Log mit dem Neuesten oben: abgeschlossene Aufträge mit Lohn, Dauer, Ruf und Aufstiegen, dazu erhaltene
+Blueprints. Neues erscheint erst groß als Popup und wandert dann ins Log. Eine Zeile darüber zeigt die Werte der Sitzung
+(Aufträge, Ruf und Lohn pro Stunde), aufgeklappt auch, was je Fraktion bis zum nächsten Rang fehlt.
 „Eigenes Fenster“ öffnet ein kleines Fenster, das über dem randlos laufenden Spiel bleibt.
 
 Mit eingerichteten Live-Daten (siehe unten) kommt der echte Kontostand dazu. Daran erkennt LogHauler auch, ob der Lohn in einer
