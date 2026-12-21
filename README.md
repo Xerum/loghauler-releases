@@ -18,14 +18,21 @@ Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Beim erst
 Windows SmartScreen warnt eventuell, weil die Exe nicht signiert ist: „Weitere Informationen“ → „Trotzdem ausführen“.
 
 Optionen (z. B. über eine Verknüpfung): `-Root "E:\StarCitizen\LIVE"` falls das Spiel nicht gefunden wird,
-`-NoAutoShot`, `-NoScmdb`, `-NoRep`, `-NoLang`, `-Port 8766`, `-NoBrowser`, `-RefreshUex`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
+`-NoAutoShot`, `-NoScmdb`, `-NoRep`, `-NoLang`, `-NoUpdate`, `-Port 8766`, `-NoBrowser`, `-RefreshUex`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
+
+## Updates
+
+Ab v0.9.0 meldet LogHauler neue Versionen selbst: Oben auf der Seite erscheint „Update auf v…“. Ein Klick lädt die Version von hier,
+vergleicht die Prüfsumme, tauscht die Exe aus und startet LogHauler neu. Im Tab „Übersicht“ lässt sich das auch automatisch
+einschalten, dann nur, solange Star Citizen nicht läuft. Geprüft wird beim Start und alle sechs Stunden.
 
 ## Blueprints auf scmdb.net automatisch abhaken
 
 LogHauler meldet erhaltene Blueprints an die geöffnete Seite [scmdb.net](https://scmdb.net) (Protokoll des SCMDB Log Watchers,
 der dann nicht zusätzlich laufen darf). Einmalig dort anmelden und unter „Watcher“ „Enable Watcher“ einschalten; fragt der
 Browser nach dem Zugriff auf das lokale Netzwerk, zulassen. Blueprints der letzten 14 Tage werden nachgetragen. Übersetzte oder
-durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. Der Tab „SCMDB“ zeigt Status und Liste.
+durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. Der Tab „SCMDB“ zeigt Status und Liste; dort lässt sich auch
+einstellen, dass LogHauler die Seite bei jedem Start mit öffnet.
 
 ## Feed
 
@@ -72,7 +79,7 @@ Stopp, Ankunftszeit beim Quantumsprung und der Laderaum deines Schiffs als Vorsc
 1. Im Spiel unter Optionen → Comms, FOIP, VR & Head Tracking „Game Telemetry“ auf „Yes“ stellen und die Passphrase kopieren.
 2. Auf der LogHauler-Seite oben „📡 Live“ öffnen, einfügen und „Verbinden“ klicken.
 
-Bleibt die Anzeige auf „wartet“, die Option im Spiel einmal aus- und wieder einschalten. Das Spiel liefert nur den gerade
+Bleibt die Anzeige auf „Spiel sendet nichts“, die Option im Spiel einmal aus- und wieder einschalten. Das Spiel liefert nur den gerade
 getrackten Auftrag und nicht alle Ziele; die Verträge kommen deshalb weiter aus dem `Game.log` und den Screenshots.
 
 **Datenschutz:** Die Live-Daten bleiben auf deinem PC und werden auch im Sync nicht geteilt. Die Passphrase liegt verschlüsselt in
@@ -88,7 +95,7 @@ die Passphrase, die Notizen kannst du jederzeit löschen.
 - Drückt direkt nach dem Annehmen eines Vertrags mit fehlenden Abholorten einmal „Druck“ (Screenshot im Spiel),
   nur wenn Star Citizen im Vordergrund ist. Abschalten mit `-NoAutoShot`.
 - Die Texterkennung läuft lokal über Windows. Netzwerk: UEX-API (Ortsdaten), GitHub (Auftragsdaten für Ruf und
-  Blueprints, ca. 14 MB je Patch; StarStrings) und, nur im Sync-Modus,
+  Blueprints, ca. 14 MB je Patch; StarStrings, neue LogHauler-Versionen) und, nur im Sync-Modus,
   ntfy.sh (Ende-zu-Ende verschlüsselt).
 
 ## Sync (gemeinsam fliegen)
