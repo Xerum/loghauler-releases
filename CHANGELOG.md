@@ -2,6 +2,16 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.13.0 – 21.12.2026
+
+**Neu**
+- Englische Oberfläche: Unter „⚙ Anzeige“ lässt sich die Sprache wählen, auch für das Menü am Symbol neben der Uhr. Beim ersten Start richtet sie sich nach Windows
+- Sicherung: Im Tab „Übersicht“ speichert „Sicherung speichern“ Blueprint-Liste, Ruf, Kontostände, Korrekturen und Einstellungen in eine Zip-Datei. „Sicherung einspielen“ holt sie zurück, auch auf einem anderen PC. Der vorherige Stand bleibt im Ordner `data` erhalten
+
+**Gut zu wissen**
+- Nicht in der Sicherung: die Telemetry-Passphrase, der Sync-Code und die Sprachdatei
+- Mit englischer Oberfläche heißt die Markierung im Spiel `[BP 4 open]` statt `[BP 4 offen]`
+
 ## v0.12.1 – 21.12.2026
 
 **Verbessert**
