@@ -33,7 +33,7 @@ einschalten, dann nur, solange Star Citizen nicht läuft. Geprüft wird beim Sta
 
 Die Oberfläche gibt es auf Deutsch und Englisch, umschaltbar oben rechts unter „⚙ Anzeige“. Beim ersten Start richtet sie sich nach Windows.
 
-The interface is available in German and English: “⚙ Anzeige” at the top right → “Sprache / Language”. At the first start it follows Windows.
+The interface is available in German and English: “⚙ Anzeige” at the top right → “Sprache / Language”. At the first start it follows Windows. English manual: `MANUAL.txt` in the release.
 
 ## Sicherung
 
