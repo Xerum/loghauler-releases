@@ -2,6 +2,11 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.12.1 – 21.12.2026
+
+**Verbessert**
+- Die Exe ist nur noch etwa 13 MB groß statt 43 MB. .NET ist weiterhin enthalten, es muss nichts installiert werden
+
 ## v0.12.0 – 21.12.2026
 
 **Neu**
