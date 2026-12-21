@@ -15,6 +15,9 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche
 Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Beim ersten Start wird Internet für die Ortsdaten
 (UEX) gebraucht.
 
+LogHauler läuft als Symbol neben der Uhr, ohne eigenes Fenster (Windows versteckt es oft hinter dem Pfeil ^): Ein Klick öffnet die
+Seite, Rechtsklick → „Beenden“ schließt das Programm.
+
 Windows SmartScreen warnt eventuell, weil die Exe nicht signiert ist: „Weitere Informationen“ → „Trotzdem ausführen“.
 
 Optionen (z. B. über eine Verknüpfung): `-Root "E:\StarCitizen\LIVE"` falls das Spiel nicht gefunden wird,
