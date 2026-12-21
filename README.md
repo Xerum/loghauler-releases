@@ -63,6 +63,7 @@ Stufen stammen aus den öffentlichen Daten von [SCMDB](https://github.com/Krovax
 ## Eigene Blueprint-Liste
 
 Der Tab „Blueprints“ führt eine Liste aller Blueprints, die du hast, und zeigt bei jedem Eintrag die Herkunft: Log, SCMDB oder von Hand.
+Die Etiketten lassen sich per Klick setzen und wegnehmen.
 Neue Blueprints kommen beim Spielen dazu, alte Logs werden beim Start gelesen. Was in keinem Log steht, ergänzt der Import von
 scmdb.net (dort im Profil „Export JSON“). Einträge lassen sich hinzufügen, entfernen und zurückholen.
 
