@@ -29,6 +29,17 @@ Ab v0.9.0 meldet LogHauler neue Versionen selbst: Oben auf der Seite erscheint �
 vergleicht die Prüfsumme, tauscht die Exe aus und startet LogHauler neu. Im Tab „Übersicht“ lässt sich das auch automatisch
 einschalten, dann nur, solange Star Citizen nicht läuft. Geprüft wird beim Start und alle sechs Stunden.
 
+## Sprache / Language
+
+Die Oberfläche gibt es auf Deutsch und Englisch, umschaltbar oben rechts unter „⚙ Anzeige“. Beim ersten Start richtet sie sich nach Windows.
+
+The interface is available in German and English: “⚙ Anzeige” at the top right → “Sprache / Language”. At the first start it follows Windows.
+
+## Sicherung
+
+Im Tab „Übersicht“ speichert „Sicherung speichern“ Blueprint-Liste, Ruf, Kontostände, Korrekturen und Einstellungen in eine Zip-Datei.
+„Sicherung einspielen“ holt sie zurück, auch auf einem anderen PC. Nicht enthalten sind Telemetry-Passphrase, Sync-Code und Sprachdatei.
+
 ## Blueprints auf scmdb.net automatisch abhaken
 
 LogHauler meldet erhaltene Blueprints an die geöffnete Seite [scmdb.net](https://scmdb.net) (Protokoll des SCMDB Log Watchers,
