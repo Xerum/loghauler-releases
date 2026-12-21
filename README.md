@@ -4,7 +4,7 @@ Routenplaner für angenommene Hauling- und Lieferverträge in **Star Citizen**. 
 mit, ergänzt fehlende Abholorte per Windows-Texterkennung aus Ingame-Screenshots und berechnet die beste
 Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche läuft im Browser.
 
-**[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ~42 MB, .NET ist enthalten)
+**[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ~13 MB, .NET ist enthalten)
 
 ## Start
 
