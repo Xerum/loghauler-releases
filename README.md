@@ -10,7 +10,7 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche
 
 1. `LogHauler.exe` in einen eigenen Ordner legen (daneben wird `data\` angelegt).
 2. Doppelklicken, der Browser öffnet http://localhost:8765/.
-3. Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch.
+3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Der Tab „Übersicht“ erklärt alle Funktionen.
 
 Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Beim ersten Start wird Internet für die Ortsdaten
 (UEX) gebraucht.
@@ -50,12 +50,18 @@ Die Werte sind geschätzt, weil der Balken nur auf etwa 1–2 % genau lesbar ist
 Spieloberfläche und ist bisher nur mit 3440x1440 getestet; sonst lassen sich Stufe und Balken von Hand eintragen. Rufwerte und
 Stufen stammen aus den öffentlichen Daten von [SCMDB](https://github.com/KrovaxCode/SCMDB_DATA).
 
+## Eigene Blueprint-Liste
+
+Der Tab „Blueprints“ führt eine Liste aller Blueprints, die du hast, und zeigt bei jedem Eintrag die Herkunft: Log, SCMDB oder von Hand.
+Neue Blueprints kommen beim Spielen dazu, alte Logs werden beim Start gelesen. Was in keinem Log steht, ergänzt der Import der CSV-Datei
+von der Fabricator-Seite auf scmdb.net. Einträge lassen sich hinzufügen, entfernen und zurückholen.
+
 ## Sprachdatei mit Blueprint-Markierung
 
 Der Tab „Sprachdatei“ installiert auf Wunsch [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken: englische
 Spieltexte mit Zusatzangaben, z. B. Klasse und Größe bei Komponenten. LogHauler lädt die Datei direkt vom GitHub-Release des Projekts,
 ergänzt Texte, die nach einem Patch noch fehlen, und markiert deine Blueprints: `[BP 4 offen]` oder `[BP ok]` im Auftragstitel,
-`[x]` in den Blueprint-Listen. Neue Blueprints und neue StarStrings-Versionen werden automatisch eingetragen (abschaltbar).
+`[x]` in den Blueprint-Listen. Was du hast, kommt aus dem Tab „Blueprints“. Neue Blueprints und neue StarStrings-Versionen werden automatisch eingetragen (abschaltbar).
 Zu sehen ist das nach einem Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
 
 ## Live-Daten aus dem Spiel (optional, ab Star Citizen 5.0)
