@@ -2,6 +2,11 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.15.0 – 21.12.2026
+
+- Sprachdatei: Aufträge mit Blueprint-Liste zeigen darüber die Belohnung („Belohnung: 21.500 aUEC“). Teilen sich mehrere Auftragsvarianten den Text, stehen alle Beträge da, ab fünf als Spanne
+- Die Auftragsdaten werden nach dem Update einmal neu geladen
+
 ## v0.14.0 – 21.12.2026
 
 - Feed: Beim Annehmen eines Auftrags siehst du sofort, ob er Blueprints gibt und welche davon dir noch fehlen. Das klappt auch, wenn mehrere Aufträge denselben Titel haben und nur manche Blueprints geben („[BP 8 offen]*“)
