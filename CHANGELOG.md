@@ -1,0 +1,129 @@
+# Changelog
+
+Alle Versionen von LogHauler, die neueste oben.
+
+## v0.12.0 – 21.12.2026
+
+**Neu**
+- Changelog: Im Tab „Übersicht“ steht unter „Was ist neu?“, was sich in welcher Version geändert hat
+
+## v0.11.0 – 21.12.2026
+
+**Neu**
+- Tab „Blueprints“: Die Etiketten Log, SCMDB und Von Hand lassen sich in der Liste per Klick setzen und wegnehmen. Weggenommene kommen auch durch einen neuen Import nicht wieder. Mindestens eines muss bleiben
+## v0.10.0 – 21.12.2026
+
+**Neu**
+- LogHauler läuft jetzt als Symbol neben der Uhr statt in einem schwarzen Fenster. Klick: Seite öffnen, Rechtsklick: Menü mit „Beenden“. Windows versteckt neue Symbole oft hinter dem Pfeil ^
+- Läuft Star Citizen und scmdb.net ist nicht verbunden, erscheint oben ein Hinweis mit „scmdb.net öffnen“ (nur, wenn du scmdb.net schon mit LogHauler benutzt hast)
+
+**Verbessert**
+- Warnungen stehen im Tab „Übersicht“, das vollständige Protokoll in `data\loghauler.log`
+
+## v0.9.0 – 21.12.2026
+
+**Neu**
+- Updates: LogHauler sucht beim Start und alle sechs Stunden nach einer neuen Version und zeigt oben „Update auf v…“. Ein Klick lädt sie, prüft die Prüfsumme und startet LogHauler neu. Im Tab „Übersicht“ geht das auch automatisch, dann nur, solange Star Citizen nicht läuft. Abschalten: `-NoUpdate`
+- Tab „SCMDB“: Auf Wunsch öffnet LogHauler scmdb.net bei jedem Start mit. Die Seite verbindet sich nur beim Laden
+
+**Verbessert**
+- Statt „Server nicht erreichbar“ steht jetzt klar da, dass LogHauler.exe nicht läuft
+- Live-Daten: „Spiel ist aus“ und „Spiel sendet nichts“ statt „wartet“, mit Erklärung
+
+## v0.8.1 – 21.12.2026
+
+**Verbessert**
+- Der SCMDB-Import liest jetzt den Export aus dem Profil auf scmdb.net („Tracking“ → „Export JSON“). Er enthält immer alle Haken, unabhängig von Filtern. Die CSV-Datei der Fabricator-Seite geht weiterhin
+
+**Behoben**
+- Blueprints, die in alten Logs anders heißen als heute im Spiel und auf SCMDB, standen doppelt oder nur als „Log“ in der Liste (Antium Arms Maroon, BlueFlame Racing Flight Suit). Sie werden jetzt zusammengeführt
+
+## v0.8.0 – 21.12.2026
+
+**Neu**
+- Tab „Blueprints“: eigene Liste deiner Blueprints. Jeder Eintrag zeigt, woher er kommt (Log, SCMDB oder von Hand)
+  - Neue Blueprints kommen beim Spielen dazu, alte Logs werden beim Start gelesen
+  - Import der CSV-Datei von der Fabricator-Seite auf scmdb.net, für alles, was in keinem Log steht
+  - Einträge hinzufügen, entfernen und zurückholen. Entfernte kommen durch einen Import nicht wieder
+- Tab „Übersicht“: erklärt alle Funktionen, mit Datenschutz und Startoptionen
+
+**Geändert**
+- Die Markierungen in der Sprachdatei richten sich nach dem Tab „Blueprints“. Die Liste der fehlenden Blueprints im Tab „Sprachdatei“ entfällt, mit „Habe ich“ eingetragene Blueprints werden übernommen
+
+## v0.7.0 – 21.12.2026
+
+**Neu: Tab „Sprachdatei“**
+- Installiert auf Wunsch [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken, direkt vom GitHub-Release des Projekts und passend zu LIVE oder PTU
+- Markiert deine Blueprints im Spiel: `[BP 4 offen]` oder `[BP ok]` im Auftragstitel, `[x]` in den Blueprint-Listen
+- Ergänzt Texte, die StarStrings nach einem Patch noch fehlen, aus den Spieldateien
+- Trägt neue Blueprints und neue StarStrings-Versionen automatisch ein (abschaltbar)
+- Liste aller fehlenden Blueprints mit Suche. „Habe ich“ ergänzt, was in keinem Log steht
+
+Ohne Klick auf „Installieren“ wird nichts am Spielordner geändert, „Entfernen“ stellt den vorherigen Zustand wieder her. Zu sehen ist alles nach einem Neustart des Spiels. Abschalten: `-NoLang`
+
+## v0.6.2 – 20.12.2026
+
+**Behoben**
+- Ein allein gemachter Auftrag wurde als Gruppe mit 2 Spielern angezeigt, wenn das Spiel nur den halben Lohn gezahlt hat. Auch der Ruf wurde dann halbiert
+- Ob ein Auftrag geteilt war, entscheidet jetzt das Log. Der Lohn zeigt nur noch, durch wie viele geteilt wurde
+- Kommt allein weniger Geld an, steht der Anteil beim Auftrag („nur 50 % des Lohns“). Der Ruf zählt dann voll und ist mit „≈“ als geschätzt markiert
+
+Falsch gezählte Aufträge werden beim ersten Start korrigiert, solange sie noch im aktuellen Game.log stehen.
+
+## v0.6.1 – 20.12.2026
+
+**Neu**
+- Der Feed ist jetzt ein Log mit dem Neuesten oben, darüber nur noch eine schmale Statuszeile. Ränge und Gelddetails lassen sich aufklappen
+- Neue Aufträge und Blueprints erscheinen erst groß als Popup und wandern dann ins Log (Klick schließt das Popup)
+- Blueprints haben einen eigenen, hervorgehobenen Eintrag
+- Andere Änderungen am Kontostand stehen als kleine Zeile dazwischen (braucht die Live-Daten, siehe LIESMICH.txt)
+
+Das Popup erscheint, solange der Tab „Feed“ oder das kleine Fenster offen ist.
+
+## v0.6.0 – 19.12.2026
+
+**Neu**
+- Tab „Feed“: jeder abgeschlossene Auftrag erscheint als Karte mit Dauer, Lohn, Ruf, Aufstiegen und Blueprints
+- Werte der Sitzung: Aufträge, Ruf und Lohn pro Stunde, dazu für jede Fraktion, wie viel Ruf, wie viele Aufträge und wie viel Zeit bis zum nächsten Rang etwa fehlen
+- Geld: echter Kontostand mit Einnahmen und Ausgaben der Sitzung und von heute (braucht die Live-Daten, siehe LIESMICH.txt)
+- Aus dem Geldeingang erkennt LogHauler, ob du allein oder in einer Gruppe warst und ob eine Teillieferung gekürzt wurde, und rechnet den Ruf entsprechend
+- „Eigenes Fenster“: kleiner Feed, der über dem randlos laufenden Spiel bleibt
+
+**Gut zu wissen**
+- Mit „≈“ markierte Werte sind geschätzt. Dass der Ruf in der Gruppe genauso geteilt wird wie das Geld, ist bisher an einem Auftrag beobachtet
+- Die Kürzung bei Teillieferungen folgt den Auftragsdaten von SCMDB und ist im Spiel noch nicht bestätigt
+- Kontostände bleiben auf deinem PC (`data\money.jsonl`)
+
+## v0.5.0 – 19.12.2026
+
+**Neu**
+- Tab „Ruf“: zeigt Stufe und Ruf je Fraktion und wie viel bis zur nächsten Stufe fehlt. Abgeschlossene Aufträge zählen automatisch dazu
+- Startwerte per Screenshot: in der mobiGlas „REP“ öffnen, Fraktion anklicken, kurz warten und „Druck“ drücken. LogHauler liest Stufe und Balken selbst, jeder Abgleich lässt sich rückgängig machen
+
+**Gut zu wissen**
+- Die Werte sind geschätzt: Der Balken ist nur auf etwa 1–2 % genau lesbar
+- Bei geteilten Aufträgen teilt LogHauler den Ruf durch die Zahl der Spieler (mit „≈“ markiert, bisher an einem Auftrag beobachtet)
+- Die Erkennung braucht die englische Spieloberfläche und ist nur mit 3440x1440 getestet. Sonst von Hand eintragen
+- Für die Rufwerte lädt LogHauler nach jedem Patch einmal ca. 14 MB von GitHub (Daten von SCMDB). Abschalten: `-NoRep`
+
+## v0.4.0 – 19.12.2026
+
+**Neu**
+- Live-Daten aus dem Spiel (optional, ab Star Citizen 5.0) über die offizielle Telemetry API: Die Route startet an deinem Standort, dazu kommen nächster Stopp, Ankunftszeit beim Quantumsprung und der Laderaum deines Schiffs als Vorschlag. Einrichtung: „📡 Live“ auf der Seite, siehe LIESMICH.txt
+- Umstellung auf .NET 10. Es ist weiterhin nichts zu installieren, die Exe ist dadurch aber ~42 MB groß
+
+**Gut zu wissen**
+- Die Live-Daten sind neu und noch wenig erprobt. Ohne Einrichtung arbeitet LogHauler wie bisher
+- Bleibt die Anzeige auf „wartet“, „Game Telemetry“ im Spiel einmal aus- und wieder einschalten
+- Die Live-Daten bleiben auf deinem PC, der Standort wird auch im Sync nicht geteilt
+
+## v0.3.0 – 18.12.2026
+
+**Neu**
+- Blueprint-Abgleich mit scmdb.net: erhaltene Blueprints werden auf der geöffneten Seite automatisch angehakt (LIVE/HOTFIX), die letzten 14 Tage werden nachgetragen. Einrichtung: siehe LIESMICH.txt. Abschalten: `-NoScmdb`
+- Oberfläche mit Tabs (Hauling, SCMDB); der SCMDB-Tab zeigt Verbindung und erhaltene Blueprints
+- Übersetzte oder durch Mods (z. B. StarStrings) geänderte Item-Namen werden für den Abgleich ins englische Original zurückübersetzt
+
+## v0.2.0 – 31.10.2026
+
+Erste öffentliche Version: einzelne Exe (~100 KB, keine Installation), Game.log-Auswertung, Texterkennung der Abholorte, Routenberechnung mit Laderaum, Quantum-Zeiten S1–S4, Sync-Modus für gemeinsames Fliegen.
