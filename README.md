@@ -18,7 +18,7 @@ Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Beim erst
 Windows SmartScreen warnt eventuell, weil die Exe nicht signiert ist: „Weitere Informationen“ → „Trotzdem ausführen“.
 
 Optionen (z. B. über eine Verknüpfung): `-Root "E:\StarCitizen\LIVE"` falls das Spiel nicht gefunden wird,
-`-NoAutoShot`, `-NoScmdb`, `-NoRep`, `-Port 8766`, `-NoBrowser`, `-RefreshUex`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
+`-NoAutoShot`, `-NoScmdb`, `-NoRep`, `-NoLang`, `-Port 8766`, `-NoBrowser`, `-RefreshUex`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
 
 ## Blueprints auf scmdb.net automatisch abhaken
 
@@ -50,6 +50,14 @@ Die Werte sind geschätzt, weil der Balken nur auf etwa 1–2 % genau lesbar ist
 Spieloberfläche und ist bisher nur mit 3440x1440 getestet; sonst lassen sich Stufe und Balken von Hand eintragen. Rufwerte und
 Stufen stammen aus den öffentlichen Daten von [SCMDB](https://github.com/KrovaxCode/SCMDB_DATA).
 
+## Sprachdatei mit Blueprint-Markierung
+
+Der Tab „Sprachdatei“ installiert auf Wunsch [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken: englische
+Spieltexte mit Zusatzangaben, z. B. Klasse und Größe bei Komponenten. LogHauler lädt die Datei direkt vom GitHub-Release des Projekts,
+ergänzt Texte, die nach einem Patch noch fehlen, und markiert deine Blueprints: `[BP 4 offen]` oder `[BP ok]` im Auftragstitel,
+`[x]` in den Blueprint-Listen. Neue Blueprints und neue StarStrings-Versionen werden automatisch eingetragen (abschaltbar).
+Zu sehen ist das nach einem Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
+
 ## Live-Daten aus dem Spiel (optional, ab Star Citizen 5.0)
 
 LogHauler kann die offizielle Telemetry API des Spiels lesen: Die Route startet an deinem Standort, dazu kommen nächster
@@ -69,10 +77,12 @@ die Passphrase, die Notizen kannst du jederzeit löschen.
 
 - Liest nur das `Game.log` samt `logbackups`, neue Screenshots, `user.cfg` und die Sprachdateien des Spiels (auch aus der `Data.p4k`) und, wenn eingerichtet, die Telemetry API. Kein Zugriff auf den Spielspeicher, nichts
   wird ins Spiel eingespeist.
+- Schreibt nur dann in den Spielordner, wenn du im Tab „Sprachdatei“ auf „Installieren“ klickst: die Sprachdatei
+  `data\Localization\english\global.ini` und `g_language` in der `user.cfg`.
 - Drückt direkt nach dem Annehmen eines Vertrags mit fehlenden Abholorten einmal „Druck“ (Screenshot im Spiel),
   nur wenn Star Citizen im Vordergrund ist. Abschalten mit `-NoAutoShot`.
-- Die Texterkennung läuft lokal über Windows. Netzwerk: UEX-API (Ortsdaten), GitHub (Auftragsdaten für die
-  Ruf-Anzeige, ca. 14 MB je Patch) und, nur im Sync-Modus,
+- Die Texterkennung läuft lokal über Windows. Netzwerk: UEX-API (Ortsdaten), GitHub (Auftragsdaten für Ruf und
+  Blueprints, ca. 14 MB je Patch; StarStrings) und, nur im Sync-Modus,
   ntfy.sh (Ende-zu-Ende verschlüsselt).
 
 ## Sync (gemeinsam fliegen)
