@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.16.0 – 22.12.2026
+
+- SCMDB: Die Seite scmdb.net muss nicht mehr offen bleiben. Es genügt, sie ab und zu für etwa zehn Sekunden zu öffnen: Sie bekommt alles Neue seit dem letzten Mal, auch nach mehr als 14 Tagen
+- Der Hinweis auf scmdb.net erscheint nur noch, wenn Blueprints seit einer Woche warten, und „Ausblenden“ blendet ihn für eine Woche aus
+- Auf scmdb.net von Hand entfernte Haken kommen nicht mehr bei jedem Verbinden zurück. „Alles noch einmal übertragen“ im Tab SCMDB übergibt die ganze Liste erneut
+- Die erste Verbindung nach dem Update übergibt noch einmal die letzten 14 Tage
+
 ## v0.15.1 – 22.12.2026
 
 - Sync: Das Senden als Host klappt wieder. ntfy.sh nimmt keine Nachrichten von Webseiten mehr an, deshalb sendet jetzt LogHauler.exe. Nur der Host braucht das Update
