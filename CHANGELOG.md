@@ -2,6 +2,10 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.16.1 – 22.12.2026
+
+- Sprachdatei: Die Markierung im Auftragstitel ist kürzer, `[BP 4]` statt `[BP 4 offen]`. Die Zahl sind die fehlenden Blueprints. Hast du alle, steht im Titel nichts mehr (bisher `[BP ok]`)
+
 ## v0.16.0 – 22.12.2026
 
 - SCMDB: Die Seite scmdb.net muss nicht mehr offen bleiben. Es genügt, sie ab und zu für etwa zehn Sekunden zu öffnen: Sie bekommt alles Neue seit dem letzten Mal, auch nach mehr als 14 Tagen
