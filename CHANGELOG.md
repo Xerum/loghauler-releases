@@ -2,6 +2,10 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.15.1 – 22.12.2026
+
+- Sync: Das Senden als Host klappt wieder. ntfy.sh nimmt keine Nachrichten von Webseiten mehr an, deshalb sendet jetzt LogHauler.exe. Nur der Host braucht das Update
+
 ## v0.15.0 – 21.12.2026
 
 - Sprachdatei: Aufträge mit Blueprint-Liste zeigen darüber die Belohnung („Belohnung: 21.500 aUEC“). Teilen sich mehrere Auftragsvarianten den Text, stehen alle Beträge da, ab fünf als Spanne
