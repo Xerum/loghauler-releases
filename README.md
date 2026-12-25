@@ -84,7 +84,7 @@ Der Tab „Sprachdatei“ installiert auf Wunsch [StarStrings](https://github.co
 Spieltexte mit Zusatzangaben, z. B. Klasse und Größe bei Komponenten. LogHauler lädt die Datei direkt vom GitHub-Release des Projekts,
 ergänzt Texte, die nach einem Patch noch fehlen, und markiert deine Blueprints: `[BP 4]` im Auftragstitel (4 fehlen, keine Markierung, wenn du alle hast),
 `[x]` in den Blueprint-Listen. Was du hast, kommt aus dem Tab „Blueprints“. Neue Blueprints und neue StarStrings-Versionen werden automatisch eingetragen (abschaltbar).
-Zu sehen ist das nach einem Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
+Auf Wunsch fallen auch die internen Auftragsnamen („Debug Names“) am Ende der Beschreibungen weg. Zu sehen ist das nach einem Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
 
 ## Live-Daten aus dem Spiel (optional, ab Star Citizen 5.0)
 
