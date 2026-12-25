@@ -2,6 +2,10 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.17.0 – 25.12.2026
+
+- Sprachdatei: neue Option „Debug Names entfernen“. Sie schneidet die internen Auftragsnamen am Ende der Auftragsbeschreibungen ab. Anfangs aus
+
 ## v0.16.2 – 25.12.2026
 
 - Feed: Ein abgeschlossener Auftrag zeigt jetzt, welchen Blueprint er gab und welche noch fehlen. Kam nichts, weil du schon alles hast, was er geben kann, steht dort „Kein neuer Blueprint“ samt Namen. Das gilt auch für ältere Aufträge im Log
