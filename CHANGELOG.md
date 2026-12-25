@@ -2,6 +2,11 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.16.2 – 25.12.2026
+
+- Feed: Ein abgeschlossener Auftrag zeigt jetzt, welchen Blueprint er gab und welche noch fehlen. Kam nichts, weil du schon alles hast, was er geben kann, steht dort „Kein neuer Blueprint“ samt Namen. Das gilt auch für ältere Aufträge im Log
+- Feed: Der Hinweis beim Annehmen eines solchen Auftrags ist besser zu sehen und nennt den Blueprint, den du schon hast
+
 ## v0.16.1 – 22.12.2026
 
 - Sprachdatei: Die Markierung im Auftragstitel ist kürzer, `[BP 4]` statt `[BP 4 offen]`. Die Zahl sind die fehlenden Blueprints. Hast du alle, steht im Titel nichts mehr (bisher `[BP ok]`)
