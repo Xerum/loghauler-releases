@@ -2,6 +2,16 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.18.0 – 27.12.2026
+
+- Neu: Karte im Tab „Hauling“. Sie zeigt die Route, die Orte und mit Live-Daten deinen Standort
+- Neu: „Letzter Tod“. Drück im Spiel die Standort-Taste (Einfg), wenn du am Boden liegst: LogHauler schickt `/showlocation` in den Spielchat und merkt sich die Stelle. Die Seite zeigt dann Kurs und Entfernung zu deiner Leiche, die Karte einen Totenkopf. Die Taste wirkt nur, wenn das Spiel vorne ist, und lässt sich unter „Live“ ändern oder ausschalten. Der Inhalt der Zwischenablage wird dabei ersetzt. Im laufenden Spiel noch nicht erprobt, Rückmeldungen sind willkommen
+- Ohne die Taste zeigt LogHauler das Gebiet deines Todes, wenn das Spiel es im Log nennt
+- Orte, Entfernungen und Frachtraum kommen jetzt aus dem installierten Spiel statt von UEX. Das Einlesen dauert nach einem Spiel-Update ein paar Sekunden
+- Frachtraum: Bei Schiffen mit Frachtmodulen stehen alle Größen zur Wahl, zum Beispiel 64 oder 792 SCU bei der Galaxy
+- Orte, die es mehrfach gibt (zum Beispiel Glaciem Ring): Es zählt die Kopie, die dem anderen Ende des Auftrags am nächsten liegt, markiert mit „(ungefähr)“
+- Die Option `-RefreshUex` heißt jetzt `-RefreshData`, der alte Name geht weiter
+
 ## v0.17.0 – 25.12.2026
 
 - Sprachdatei: neue Option „Debug Names entfernen“. Sie schneidet die internen Auftragsnamen am Ende der Auftragsbeschreibungen ab. Anfangs aus
