@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.28.0 – 27.12.2026
+
+- Die neun Ansichten sind jetzt in fünf Bereiche gegliedert. Unter **Cockpit** findest du Feed und Marker, unter **Fortschritt** Ruf, Blueprints und SCMDB. **System** enthält Übersicht und Sprachdatei. Hauling und Mining bleiben direkt erreichbar.
+- Beim Wechsel zwischen Bereichen öffnet sich die zuletzt besuchte Ansicht des jeweiligen Bereichs. Unter **System → Übersicht** gibt es Schnellzugriffe und ein aufklappbares Handbuch.
+- Das neue Standarddesign hat türkise Akzente und eigene Symbole. Die Navigation und die Kartenwerkzeuge passen sich der Fensterbreite an.
+- Hauling misst jetzt die Breite der Routenansicht korrekt, damit Route und Aufträge auf breiten Bildschirmen nebeneinander erscheinen.
+
 ## v0.27.0 – 27.12.2026
 
 - Unter „Marker“ findest du Jumptown, Raven’s Roost, Paradise Cove und Echo Island mit dem nächsten OM und der geschätzten Entfernung. Ein Klick öffnet das Ziel auf dem 3D-Globus.
