@@ -50,6 +50,12 @@ einstellen, dass LogHauler die Seite bei jedem Start mit öffnet.
 
 ## Feed
 
+Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
+Ziehe oder zoome, um die Ansicht selbst zu steuern. „Auto-Zoom“ schaltet die Automatik wieder ein.
+Du kannst die Karte ausblenden, die Breite ändern oder das Dashboard im Vollbild öffnen.
+Stationen, Krankenbetten und Flugverlauf lassen sich einzeln einblenden. Die Entfernung zum nächsten
+Krankenbett auf Nyx I bezieht sich auf dein letztes `/showlocation`.
+
 Der Tab „Feed“ ist ein Log mit dem Neuesten oben: abgeschlossene Aufträge mit Lohn, Dauer, Ruf und Aufstiegen, dazu erhaltene
 Blueprints. Neues erscheint erst groß als Popup und wandert dann ins Log. Eine Zeile darüber zeigt die Werte der Sitzung
 (Aufträge, Ruf und Lohn pro Stunde), aufgeklappt auch, was je Fraktion bis zum nächsten Rang fehlt.
