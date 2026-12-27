@@ -104,7 +104,7 @@ die Passphrase, die Notizen kannst du jederzeit löschen.
 ## Karte und „Letzter Tod“
 
 Der Tab „Hauling“ zeigt die Route auf einer Karte. Wenn du im Spiel am Boden liegst, drück die Standort-Taste (Einfg): LogHauler merkt sich die Stelle
-und zeigt Kurs und Entfernung zu deiner Leiche. Auf dem Rückweg die Taste noch einmal drücken. Das ist neu und im laufenden Spiel noch nicht erprobt.
+und zeigt Kurs und Entfernung zu deiner Leiche. Auf dem Rückweg die Taste noch einmal drücken. Das ist neu; Kurs und Entfernung auf Planeten sind im laufenden Spiel noch nicht erprobt.
 Die Positionen bleiben auf deinem PC (`data\locate.json`).
 
 ## Was das Tool macht und was nicht
