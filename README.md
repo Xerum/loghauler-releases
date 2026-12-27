@@ -6,6 +6,9 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche
 
 **[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ~13 MB, .NET ist enthalten)
 
+Unter **Hauling → Frachtraum** siehst du einen drehbaren Beladevorschlag für jeden Halt.
+Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
+
 ## Start
 
 1. `LogHauler.exe` in einen eigenen Ordner legen (daneben wird `data\` angelegt).
@@ -61,9 +64,13 @@ Optionale Signaltöne melden neue Blueprints, Auftragsabschlüsse und die Annäh
 
 Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
 Ziehe oder zoome, um die Ansicht selbst zu steuern. „Auto-Zoom“ schaltet die Automatik wieder ein.
-Du kannst die Karte ausblenden, die Breite ändern oder das Dashboard im Vollbild öffnen.
+Du kannst die Karte ausblenden, auf volle Breite vergrößern oder das Dashboard im Vollbild öffnen.
+Schriftgrößen und kompakte Bedienelemente lassen sich pro Profil einstellen.
 Unter „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren.
 Die Diagnose zeigt die letzte Tasteneingabe, das Alter der Koordinaten und mögliche Fehler bei der Abfrage.
+
+Über **Marker** öffnest du Jumptown, Raven’s Roost, Paradise Cove und Echo Island direkt auf dem Globus.
+Die Liste zeigt zu jedem Ziel den nächsten Orbitmarker und die geschätzte Entfernung.
 
 Auf dem **3D-Globus** kannst du Planeten und Monde drehen, zoomen und Navigationsziele auswählen.
 LogHauler liest die Oberflächen lokal aus deinen Spieldaten. „Auto“ wechselt mit Live-Daten zwischen Sternenkarte und Globus.
