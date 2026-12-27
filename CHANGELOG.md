@@ -2,6 +2,14 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.25.0 – 27.12.2026
+
+- Im Feed kannst du den 3D-Globus drehen, zoomen und Ziele für die Navigation auswählen. Zum Ausrichten eines rotierenden Planeten brauchst du eine Positionsabfrage an einem bekannten Ort auf der Oberfläche.
+- Unter „Module“ kannst du Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren. Die Karte lässt sich rechts oder links anordnen.
+- Die Flugspur zeigt Positionsabfragen in Grün, geschätzte Abschnitte in Orange und Verbindungen zwischen bekannten Orten in Blau.
+- „Blueprint-Farming“ schlägt Aufträge für fehlende Blueprints vor. Der Anteil passender Auftragsvarianten sagt nichts über die Dropchance aus.
+- Die Standortdiagnose zeigt die letzte Eingabe und das Alter der Koordinaten. Sie unterscheidet Probleme mit dem Spielfokus, der Zwischenablage und ausbleibenden Antworten auf `/showlocation`.
+
 ## v0.24.0 – 27.12.2026
 
 - Der Feed zeigt Karte und Auftragsverlauf nebeneinander. Du kannst die Kartenbreite ändern, die Karte ausblenden oder das Dashboard im Vollbild öffnen. Das kleine Feed-Fenster bleibt kompakt
