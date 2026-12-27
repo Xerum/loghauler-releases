@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.22.0 – 27.12.2026
+
+- Neu: Krankenbetten in Außenposten auf Nyx I. Der Tab „Marker“ kennt 116 Orte aus deinen Spieldateien. Drück auf Nyx I an einem Außenposten die Standort-Taste, dann stehen dort die nächsten mit Entfernung. „Navigieren“ legt einen Marker an und führt dich hin
+- Laut Spieldateien kannst du dort heilen, aber nicht respawnen. Ob dort Gegner sind, weiß LogHauler nicht
+- Der Marker kann einige Kilometer danebenliegen, weil LogHauler die Drehung des Planeten aus dem Gebiet deiner letzten Position schätzt
+- Noch nicht im laufenden Spiel ausprobiert. Schreibt gern, ob die Betten da sind und wie weit der Marker danebenlag
+
 ## v0.21.0 – 27.12.2026
 
 - Neu: Tab „Mining“. Tipp den Wert aus deinem Scan ein, und LogHauler nennt das Erz und die Zahl der Steine. Eine Tabelle zeigt, wo es welches Erz gibt und wie groß sein Anteil dort ist. Beim Abbau von Hand und mit dem Fahrzeug haben alle Edelsteine denselben Scanwert und lassen sich nicht unterscheiden
