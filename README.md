@@ -108,7 +108,7 @@ Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteh
 
 „Navigieren“ blendet im Spiel einen Pfeil und die Entfernung ein. Das Overlay ist ein eigenes, durchsichtiges Fenster über dem Spiel, Klicks gehen hindurch,
 am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
-meldet das Overlay auch abgeschlossene Aufträge, Ruf und neue Blueprints („⚙ Anzeige“ → „Overlay im Spiel“).
+meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints („⚙ Anzeige“ → „Overlay im Spiel“).
 
 Die Positionen bleiben auf deinem PC (`data\locate.json`).
 
