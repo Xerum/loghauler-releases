@@ -85,6 +85,11 @@ Die **Materialliste** im selben Tab zählt zusammen, was du zum Herstellen brauc
 Der Tab „Mining“ nennt zum Scanwert das Erz und die Zahl der Steine und zeigt, wo es welches Erz gibt. Edelsteine für den Abbau von Hand oder mit dem
 Fahrzeug haben alle denselben Scanwert und lassen sich nicht unterscheiden.
 
+Mit **Abbaugebiete finden** in der Materialliste siehst du bis zu fünf Gebiete für die Materialien, die dir noch fehlen.
+Du kannst nach der Zahl der gesuchten Materialien oder nach der Luftlinie von deinem Standort über das Gebiet zur nächsten
+Raffinerie im selben System sortieren. Klick auf ein Gebiet, um den Scanner darauf einzustellen. Er markiert gesuchte Erze
+und Begleitstoffe grün.
+
 ## Sprachdatei mit Blueprint-Markierung
 
 Der Tab „Sprachdatei“ installiert auf Wunsch [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken: englische
