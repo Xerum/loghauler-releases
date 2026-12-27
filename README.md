@@ -101,10 +101,15 @@ getrackten Auftrag und nicht alle Ziele; die Verträge kommen deshalb weiter aus
 `data\telemetry.key`, Sprünge und Auftragsdaten als Notiz in `data\jumps.jsonl` und `data\contracts.jsonl`, Kontostände in `data\money.jsonl`. „Ausschalten“ löscht
 die Passphrase, die Notizen kannst du jederzeit löschen.
 
-## Karte und „Letzter Tod“
+## Karte, Marker und Overlay
 
-Der Tab „Hauling“ zeigt die Route auf einer Karte. Wenn du im Spiel am Boden liegst, drück die Standort-Taste (Einfg): LogHauler merkt sich die Stelle
-und zeigt Kurs und Entfernung zu deiner Leiche. Auf dem Rückweg die Taste noch einmal drücken. Das ist neu; Kurs und Entfernung auf Planeten sind im laufenden Spiel noch nicht erprobt.
+Der Tab „Hauling“ zeigt die Route auf einer Karte. Im Tab „Marker“ speicherst du Stellen im Spiel und findest deine Leiche wieder: Drück im Spiel die
+Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteht der Todesmarker von selbst; die Taste am Boden liegend speichert die genaue Stelle.
+
+„Navigieren“ blendet im Spiel einen Pfeil und die Entfernung ein. Das Overlay ist ein eigenes, durchsichtiges Fenster über dem Spiel, Klicks gehen hindurch,
+am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
+meldet das Overlay auch abgeschlossene Aufträge, Ruf und neue Blueprints („⚙ Anzeige“ → „Overlay im Spiel“).
+
 Die Positionen bleiben auf deinem PC (`data\locate.json`).
 
 ## Was das Tool macht und was nicht
