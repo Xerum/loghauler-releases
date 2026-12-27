@@ -2,9 +2,9 @@
 
 Routenplaner für angenommene Hauling- und Lieferverträge in **Star Citizen**. LogHauler liest das `Game.log`
 mit, ergänzt fehlende Abholorte per Windows-Texterkennung aus Ingame-Screenshots und berechnet die beste
-Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche läuft im Browser.
+Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. LogHauler öffnet ein eigenes Windows-Fenster.
 
-**[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ~13 MB, .NET ist enthalten)
+**[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ca. 57 MB, .NET ist enthalten)
 
 Unter **Hauling → Frachtraum** siehst du einen drehbaren Beladevorschlag für jeden Halt.
 Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
@@ -19,14 +19,13 @@ Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kiste
 ## Start
 
 1. `LogHauler.exe` in einen eigenen Ordner legen (daneben wird `data\` angelegt).
-2. Doppelklicken, der Browser öffnet http://localhost:8765/.
+2. Doppelklicken, um das Hauptfenster zu öffnen.
 3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Das Handbuch findest du unter **System → Übersicht**.
 
-Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Orte, Entfernungen, Frachtraum, Aufträge, Erze und
+Voraussetzungen: Windows 10/11 (64 Bit) mit Microsoft Edge WebView2 Runtime für das Desktop-Fenster. Orte, Entfernungen, Frachtraum, Aufträge, Erze und
 Rezepte liest LogHauler aus dem installierten Spiel.
 
-LogHauler läuft als Symbol neben der Uhr, ohne eigenes Fenster (Windows versteckt es oft hinter dem Pfeil ^): Ein Klick öffnet die
-Seite, Rechtsklick → „Beenden“ schließt das Programm.
+Das Hauptfenster zu schließen beendet den zugehörigen Dienst. Mit `-NoBrowser` läuft LogHauler im Infobereich. Ohne WebView2 öffnet sich die Browseransicht. Das Desktop-Fenster nutzt ein eigenes Profil. Im Browser gespeicherte Einstellungen und Listen bleiben dort unter http://localhost:8765/ verfügbar, solange LogHauler läuft.
 
 Windows SmartScreen warnt eventuell, weil die Exe nicht signiert ist: „Weitere Informationen“ → „Trotzdem ausführen“.
 
