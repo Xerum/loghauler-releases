@@ -48,7 +48,16 @@ Browser nach dem Zugriff auf das lokale Netzwerk, zulassen. Blueprints der letzt
 durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. Der Tab „SCMDB“ zeigt Status und Liste; dort lässt sich auch
 einstellen, dass LogHauler die Seite bei jedem Start mit öffnet.
 
+## Ladefolge
+
+Die Hauling-Route nummeriert die Ladung an jedem Abholort. Verstaue Lieferungen für spätere Stopps zuerst und halte
+die nächsten Lieferungen zugänglich. Die Zahl hinter # bezeichnet den Entladestopp.
+
 ## Feed
+
+„Speichern unter“ legt ein eigenes Dashboard-Profil an. „Automatisches Layout“ wählt anhand von Auftrag, Schiff und Route
+zwischen Allgemein, Kampf, Mining und Hauling. Zu den Fluginstrumenten gehören Kompass, Höhenmesser und Vertikalgeschwindigkeit.
+Optionale Signaltöne melden neue Blueprints, Auftragsabschlüsse und die Annäherung an ein Navigationsziel unter 1 km.
 
 Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
 Ziehe oder zoome, um die Ansicht selbst zu steuern. „Auto-Zoom“ schaltet die Automatik wieder ein.
@@ -57,6 +66,9 @@ Unter „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quan
 Die Diagnose zeigt die letzte Tasteneingabe, das Alter der Koordinaten und mögliche Fehler bei der Abfrage.
 
 Auf dem **3D-Globus** kannst du Planeten und Monde drehen, zoomen und Navigationsziele auswählen.
+LogHauler liest die Oberflächen lokal aus deinen Spieldaten. „Auto“ wechselt mit Live-Daten zwischen Sternenkarte und Globus.
+„Messen“ schätzt Strecke und Flugzeit zwischen zwei Punkten. Die Orbitmarker OM-1 bis OM-6 und die Zeiten für
+Sonnenaufgang und Sonnenuntergang sind Näherungen.
 Zum Ausrichten eines rotierenden Planeten nutze `/showlocation` an einem bekannten Ort auf der Oberfläche.
 Die Flugspur zeigt Positionsabfragen in Grün, geschätzte Wege in Orange und Verbindungen zwischen bekannten Orten in Blau.
 Stationen, Krankenbetten und Flugspur lassen sich einzeln einblenden. Die Entfernung zum nächsten
@@ -84,6 +96,9 @@ Spieloberfläche und ist bisher nur mit 3440x1440 getestet; sonst lassen sich St
 Stufen stammen aus deinen Spieldateien.
 
 ## Blueprint-Farming
+
+Die Fortschrittsbalken zeigen, wie viele Blueprints du je Kategorie besitzt. Öffne eine Kategorie und klicke auf einen
+fehlenden Blueprint, um direkt nach passenden Aufträgen zu suchen.
 
 Im Tab „Blueprints“ findest du Aufträge für fehlende Blueprints. Suche nach Blueprint, Auftrag oder Fraktion und sortiere nach
 fehlenden Blueprints, Anteil passender Varianten oder Lohn. Die Anzahl der Varianten sagt nichts über die Dropchance aus.
