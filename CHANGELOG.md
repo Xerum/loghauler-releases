@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.23.0 – 27.12.2026
+
+- „Abbaugebiete finden“ in der Materialliste zeigt bis zu fünf Gebiete für fehlende Materialien. Sortiere nach der Anzahl gesuchter Materialien oder nach der Strecke über das Gebiet zur nächsten Raffinerie im selben System
+- Ein Klick auf das Gebiet stellt den Scanner darauf ein. Gesuchte Erze und Begleitstoffe sind grün markiert
+- Wenn mehrere Aufträge zu einem Screenshot passen, kannst du ihn anhand von Dateiname und Orten zuordnen. Bereits zugeordnete Bilder bleiben bei ihrem Auftrag
+- Die Oberfläche ist in einzelne Dateien aufgeteilt. Die EXE enthält weiterhin alles
+
 ## v0.22.0 – 27.12.2026
 
 - Neu: Krankenbetten in Außenposten auf Nyx I. Der Tab „Marker“ kennt 116 Orte aus deinen Spieldateien. Drück auf Nyx I an einem Außenposten die Standort-Taste, dann stehen dort die nächsten mit Entfernung. „Navigieren“ legt einen Marker an und führt dich hin
