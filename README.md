@@ -9,11 +9,18 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche
 Unter **Hauling → Frachtraum** siehst du einen drehbaren Beladevorschlag für jeden Halt.
 Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
 
+## Navigation
+
+- **Cockpit** enthält Feed und Marker.
+- **Hauling** und **Mining** erreichst du direkt.
+- **Fortschritt** bündelt Ruf, Blueprints und SCMDB.
+- **System** enthält die Sprachdatei und die Übersicht mit Schnellzugriffen, Updates, Sicherung und Handbuch.
+
 ## Start
 
 1. `LogHauler.exe` in einen eigenen Ordner legen (daneben wird `data\` angelegt).
 2. Doppelklicken, der Browser öffnet http://localhost:8765/.
-3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Der Tab „Übersicht“ erklärt alle Funktionen.
+3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Das Handbuch findest du unter **System → Übersicht**.
 
 Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Orte, Entfernungen, Frachtraum, Aufträge, Erze und
 Rezepte liest LogHauler aus dem installierten Spiel.
