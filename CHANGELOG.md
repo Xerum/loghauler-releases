@@ -2,6 +2,16 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.21.0 – 27.12.2026
+
+- Neu: Tab „Mining“. Tipp den Wert aus deinem Scan ein, und LogHauler nennt das Erz und die Zahl der Steine. Eine Tabelle zeigt, wo es welches Erz gibt und wie groß sein Anteil dort ist. Beim Abbau von Hand und mit dem Fahrzeug haben alle Edelsteine denselben Scanwert und lassen sich nicht unterscheiden
+- Neu: Materialliste im Tab „Blueprints“. Wähl aus, was du herstellen willst und wie oft: LogHauler zählt Material und Zeit zusammen und zeigt, wo es die Erze gibt. Was du schon hast, trägst du selbst ein
+- Neu: Marker teilen. „Code kopieren“ im Tab „Marker“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügt. Der Code enthält die genaue Position, ihre Uhrzeit und den Namen. Beide PC-Uhren müssen stimmen, weil sich Planeten drehen
+- Neu: Der Tab „Marker“ zeigt die nächsten Krankenhäuser und Kliniken. Betten in Schiffen, Außenposten und Bunkern sind nicht dabei
+- Lohn, Ruf und Blueprints der Aufträge kommen jetzt aus deinen eigenen Spieldateien statt aus den SCMDB-Daten. Der Download von etwa 14 MB je Patch entfällt, und neue Aufträge sind direkt nach einem Patch bekannt
+- Die meisten Löhne rechnet das Spiel mit einer Formel aus, die nicht in den Dateien steht. LogHauler nutzt eine hergeleitete, die in 5.0 bei allen verglichenen Aufträgen stimmte. Ändert CIG sie, können Löhne bis zu einem Update von LogHauler falsch sein
+- Noch nicht im laufenden Spiel ausprobiert: Scanwerte, Materialmengen und Codes zwischen zwei PCs. Schreibt gern, ob es bei euch klappt
+
 ## v0.20.0 – 27.12.2026
 
 - Overlay: Auch gerade angenommene Aufträge werden gezeigt. Ein violetter Block nennt die Blueprints, die dir noch fehlen und die dieser Auftrag geben kann. Sonst steht da, dass es keinen neuen gibt. Dabei zählt die genaue Variante, nicht nur der Titel
