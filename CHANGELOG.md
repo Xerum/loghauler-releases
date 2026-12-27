@@ -2,6 +2,17 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.19.0 – 27.12.2026
+
+- Neu: Tab „Marker“. Drück im Spiel die Standort-Taste und speichere die Position hier unter einem Namen. Deine Todesmarker stehen in derselben Liste. „Navigieren“ wählt das Ziel, mit einem Klick wechselst du zu einem anderen
+- Neu: Overlay im Spiel. Ein Pfeil zeigt, wohin du das Schiff drehen musst, dazu die Entfernung zum Marker. Es ist durchsichtig, Klicks gehen hindurch, und es erscheint erst nach einem Klick auf „Navigieren“. Der Pfeil braucht Live-Daten und ein Schiff in Bodennähe. Das Spiel muss randlos (Borderless) laufen
+- Neu: Meldungen im Overlay über abgeschlossene Aufträge mit Bezahlung, Ruf und neuen Blueprints. Anfangs aus
+- „⚙ Anzeige“ → „Overlay im Spiel“ schaltet Navigation und Meldungen ein und aus
+- „Eigenes Fenster“ zeigt dieselbe Navigation in einem kleinen Fenster, das im Vordergrund bleibt
+- Kurs und Entfernung auf Planeten sind jetzt im laufenden Spiel erprobt: Ein Flug über 9 km endete 10 m neben der gespeicherten Stelle. Die Standort-Taste geht auch, während du am Boden liegst
+- Behoben: Nach einem Neustart, während du am Boden lagst, wurde die Stelle nicht mehr als die deiner Leiche gespeichert
+- Behoben: Nach einem nicht gemeldeten Respawn konnte eine Position an einem anderen Ort als die deiner Leiche gelten
+
 ## v0.18.1 – 27.12.2026
 
 - Behoben: Die Standort-Taste tat im Spiel nichts, weil Star Citizen Tastenkürzel anderer Programme nicht durchlässt. Im laufenden Spiel erprobt: Der Chat geht auf, der Befehl wird abgeschickt und die Position kommt an. Noch nicht erprobt: Kurs und Entfernung auf einem Planeten und die Taste, während du am Boden liegst
