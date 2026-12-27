@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.20.0 – 27.12.2026
+
+- Overlay: Auch gerade angenommene Aufträge werden gezeigt. Ein violetter Block nennt die Blueprints, die dir noch fehlen und die dieser Auftrag geben kann. Sonst steht da, dass es keinen neuen gibt. Dabei zählt die genaue Variante, nicht nur der Titel
+- Overlay: andere Änderungen deines Kontostands. Mehrere schnelle Käufe werden zu einer Meldung mit der Summe. Braucht Live-Daten
+- Blueprint-Liste: Die neuesten stehen jetzt oben. Ein Klick auf eine Spaltenüberschrift sortiert nach Name, Herkunft oder Datum, ein weiterer dreht die Reihenfolge um
+
 ## v0.19.0 – 27.12.2026
 
 - Neu: Tab „Marker“. Drück im Spiel die Standort-Taste und speichere die Position hier unter einem Namen. Deine Todesmarker stehen in derselben Liste. „Navigieren“ wählt das Ziel, mit einem Klick wechselst du zu einem anderen
