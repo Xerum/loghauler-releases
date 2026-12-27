@@ -12,8 +12,8 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche
 2. Doppelklicken, der Browser öffnet http://localhost:8765/.
 3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Der Tab „Übersicht“ erklärt alle Funktionen.
 
-Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Orte, Entfernungen und Frachtraum liest LogHauler
-aus dem installierten Spiel.
+Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Orte, Entfernungen, Frachtraum, Aufträge, Erze und
+Rezepte liest LogHauler aus dem installierten Spiel.
 
 LogHauler läuft als Symbol neben der Uhr, ohne eigenes Fenster (Windows versteckt es oft hinter dem Pfeil ^): Ein Klick öffnet die
 Seite, Rechtsklick → „Beenden“ schließt das Programm.
@@ -69,7 +69,7 @@ heraus, deshalb rechnet LogHauler ihn mit:
 
 Die Werte sind geschätzt, weil der Balken nur auf etwa 1–2 % genau lesbar ist. Die Erkennung braucht die englische
 Spieloberfläche und ist bisher nur mit 3440x1440 getestet; sonst lassen sich Stufe und Balken von Hand eintragen. Rufwerte und
-Stufen stammen aus den öffentlichen Daten von [SCMDB](https://github.com/KrovaxCode/SCMDB_DATA).
+Stufen stammen aus deinen Spieldateien.
 
 ## Eigene Blueprint-Liste
 
@@ -77,6 +77,13 @@ Der Tab „Blueprints“ führt eine Liste aller Blueprints, die du hast, und ze
 Die Etiketten lassen sich per Klick setzen und wegnehmen.
 Neue Blueprints kommen beim Spielen dazu, alte Logs werden beim Start gelesen. Was in keinem Log steht, ergänzt der Import von
 scmdb.net (dort im Profil „Export JSON“). Einträge lassen sich hinzufügen, entfernen und zurückholen.
+
+Die **Materialliste** im selben Tab zählt zusammen, was du zum Herstellen brauchst, und zeigt, wo es die Erze gibt. Was du schon hast, trägst du selbst ein.
+
+## Mining
+
+Der Tab „Mining“ nennt zum Scanwert das Erz und die Zahl der Steine und zeigt, wo es welches Erz gibt. Edelsteine für den Abbau von Hand oder mit dem
+Fahrzeug haben alle denselben Scanwert und lassen sich nicht unterscheiden.
 
 ## Sprachdatei mit Blueprint-Markierung
 
@@ -110,7 +117,9 @@ Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteh
 am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
 meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints („⚙ Anzeige“ → „Overlay im Spiel“).
 
-Die Positionen bleiben auf deinem PC (`data\locate.json`).
+„Code kopieren“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügen kann. Der Tab zeigt auch die nächsten Krankenhäuser und Kliniken.
+
+Die Positionen bleiben auf deinem PC (`data\locate.json`), außer du gibst selbst einen Code weiter.
 
 ## Was das Tool macht und was nicht
 
@@ -121,8 +130,7 @@ Die Positionen bleiben auf deinem PC (`data\locate.json`).
   nur wenn Star Citizen im Vordergrund ist. Abschalten mit `-NoAutoShot`.
 - Schickt `/showlocation` in den Spielchat, wenn **du** die Standort-Taste (Einfg) drückst, nur wenn Star Citizen im Vordergrund ist. Solange das Spiel
   läuft, werden kurze Texte in der Zwischenablage auf Koordinaten geprüft, alles andere wird ignoriert. Abschalten unter „Live“ → „Standort-Taste: Aus“.
-- Die Texterkennung läuft lokal über Windows. Netzwerk: GitHub (Auftragsdaten für Ruf und
-  Blueprints, ca. 14 MB je Patch; StarStrings, neue LogHauler-Versionen) und, nur im Sync-Modus,
+- Die Texterkennung läuft lokal über Windows. Netzwerk: GitHub (StarStrings, neue LogHauler-Versionen) und, nur im Sync-Modus,
   ntfy.sh (Ende-zu-Ende verschlüsselt).
 
 ## Sync (gemeinsam fliegen)
