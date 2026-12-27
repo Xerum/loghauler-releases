@@ -72,6 +72,7 @@ Optionale Signaltöne melden neue Blueprints, Auftragsabschlüsse und die Annäh
 Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
 Ziehe oder zoome, um die Ansicht selbst zu steuern. „Auto-Zoom“ schaltet die Automatik wieder ein.
 Du kannst die Karte ausblenden, auf volle Breite vergrößern oder das Dashboard im Vollbild öffnen.
+Die Kartenbreite stellst du oben im Feed ein. Beim Ziehen siehst du den Prozentwert, beim Loslassen passt sich die Karte an.
 Schriftgrößen und kompakte Bedienelemente lassen sich pro Profil einstellen.
 Unter „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren.
 Die Diagnose zeigt die letzte Tasteneingabe, das Alter der Koordinaten und mögliche Fehler bei der Abfrage.
@@ -89,7 +90,8 @@ Stationen, Krankenbetten und Flugspur lassen sich einzeln einblenden. Die Entfer
 Krankenbett auf Nyx I bezieht sich auf dein letztes `/showlocation`.
 
 Der Tab „Feed“ ist ein Log mit dem Neuesten oben: abgeschlossene Aufträge mit Lohn, Dauer, Ruf und Aufstiegen, dazu erhaltene
-Blueprints. Neues erscheint erst groß als Popup und wandert dann ins Log. Eine Zeile darüber zeigt die Werte der Sitzung
+Blueprints. Neues erscheint erst groß als Popup und wandert dann ins Log. Erhaltene Blueprints stehen direkt in der
+Missionsmeldung, wenn Empfangszeit und mögliche Belohnungen zum Auftrag passen. Eine Zeile darüber zeigt die Werte der Sitzung
 (Aufträge, Ruf und Lohn pro Stunde), aufgeklappt auch, was je Fraktion bis zum nächsten Rang fehlt.
 „Eigenes Fenster“ öffnet ein kleines Fenster, das über dem randlos laufenden Spiel bleibt.
 
