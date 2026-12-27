@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.27.0 – 27.12.2026
+
+- Unter „Marker“ findest du Jumptown, Raven’s Roost, Paradise Cove und Echo Island mit dem nächsten OM und der geschätzten Entfernung. Ein Klick öffnet das Ziel auf dem 3D-Globus.
+- „Hauling“ zeigt einen drehbaren Beladevorschlag je Halt. Die Frachtraster stammen aus deinen Spieldaten. Kistengrößen und Positionen sind geschätzt. Klicke auf ein Ziel, um seine Fracht hervorzuheben.
+- Im Feed kannst du Schriftgrößen je Profil anpassen, die Bedienelemente kompakter darstellen und die Karte auf die volle Breite vergrößern.
+
 ## v0.26.0 – 27.12.2026
 
 - Der 3D-Globus lädt die Oberflächen von 29 Planeten und Monden lokal aus den Spieldaten. „Auto“ wechselt mit Live-Daten zwischen Sternenkarte und Globus.
