@@ -53,7 +53,13 @@ einstellen, dass LogHauler die Seite bei jedem Start mit öffnet.
 Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
 Ziehe oder zoome, um die Ansicht selbst zu steuern. „Auto-Zoom“ schaltet die Automatik wieder ein.
 Du kannst die Karte ausblenden, die Breite ändern oder das Dashboard im Vollbild öffnen.
-Stationen, Krankenbetten und Flugverlauf lassen sich einzeln einblenden. Die Entfernung zum nächsten
+Unter „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren.
+Die Diagnose zeigt die letzte Tasteneingabe, das Alter der Koordinaten und mögliche Fehler bei der Abfrage.
+
+Auf dem **3D-Globus** kannst du Planeten und Monde drehen, zoomen und Navigationsziele auswählen.
+Zum Ausrichten eines rotierenden Planeten nutze `/showlocation` an einem bekannten Ort auf der Oberfläche.
+Die Flugspur zeigt Positionsabfragen in Grün, geschätzte Wege in Orange und Verbindungen zwischen bekannten Orten in Blau.
+Stationen, Krankenbetten und Flugspur lassen sich einzeln einblenden. Die Entfernung zum nächsten
 Krankenbett auf Nyx I bezieht sich auf dein letztes `/showlocation`.
 
 Der Tab „Feed“ ist ein Log mit dem Neuesten oben: abgeschlossene Aufträge mit Lohn, Dauer, Ruf und Aufstiegen, dazu erhaltene
@@ -76,6 +82,12 @@ heraus, deshalb rechnet LogHauler ihn mit:
 Die Werte sind geschätzt, weil der Balken nur auf etwa 1–2 % genau lesbar ist. Die Erkennung braucht die englische
 Spieloberfläche und ist bisher nur mit 3440x1440 getestet; sonst lassen sich Stufe und Balken von Hand eintragen. Rufwerte und
 Stufen stammen aus deinen Spieldateien.
+
+## Blueprint-Farming
+
+Im Tab „Blueprints“ findest du Aufträge für fehlende Blueprints. Suche nach Blueprint, Auftrag oder Fraktion und sortiere nach
+fehlenden Blueprints, Anteil passender Varianten oder Lohn. Die Anzahl der Varianten sagt nichts über die Dropchance aus.
+Nach der Annahme zeigt der Feed die möglichen Belohnungen der konkreten Variante.
 
 ## Eigene Blueprint-Liste
 
