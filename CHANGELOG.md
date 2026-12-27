@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.24.0 – 27.12.2026
+
+- Der Feed zeigt Karte und Auftragsverlauf nebeneinander. Du kannst die Kartenbreite ändern, die Karte ausblenden oder das Dashboard im Vollbild öffnen. Das kleine Feed-Fenster bleibt kompakt
+- Mit Live-Daten zeigt der Auto-Zoom beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung. Ziehen oder Zoomen pausiert die Automatik. Mit „Auto-Zoom“ schaltest du sie wieder ein
+- Stationen, Krankenbetten und Flugverlauf lassen sich einzeln einblenden. Der Flugverlauf verbindet erkannte Orte. Die Entfernung zum nächsten Krankenbett auf Nyx I bezieht sich auf dein letztes `/showlocation`
+- Die Sitzungsübersicht zeigt zusätzlich neue Blueprints und bei verfügbaren Kontodaten die Änderung des Kontostands
+
 ## v0.23.0 – 27.12.2026
 
 - „Abbaugebiete finden“ in der Materialliste zeigt bis zu fünf Gebiete für fehlende Materialien. Sortiere nach der Anzahl gesuchter Materialien oder nach der Strecke über das Gebiet zur nächsten Raffinerie im selben System
