@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.29.0 – 27.12.2026
+
+- LogHauler öffnet ein eigenes Windows-Fenster mit einklappbarer Navigation, animiertem Feed, fließendem Kartenzoom und separaten Fenstern für Feed und Marker. Animationen lassen sich abschalten.
+- Schließe das Hauptfenster, um LogHauler zu beenden. Mit `-NoBrowser` läuft es wie bisher im Infobereich. Fehlt die Microsoft Edge WebView2 Runtime, öffnet sich die Browseransicht.
+- Der Ordner `data` bleibt erhalten. Das Desktop-Fenster verwendet ein eigenes Browserprofil. Rein im Browser gespeicherte Einstellungen und Listen bleiben im bisherigen Browser unter http://localhost:8765/ verfügbar, solange LogHauler läuft.
+
 ## v0.28.1 – 27.12.2026
 
 - Im Feed stehen erhaltene Blueprints direkt in der Missionsmeldung und im Verlauf. Auch ein bereits sichtbares Popup wird ergänzt. LogHauler vergleicht den Empfangszeitpunkt mit dem Missionsende und prüft die möglichen Belohnungen. Ohne passenden Auftrag bleibt die Meldung separat.
