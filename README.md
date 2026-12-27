@@ -117,7 +117,7 @@ Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteh
 am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
 meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints („⚙ Anzeige“ → „Overlay im Spiel“).
 
-„Code kopieren“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügen kann. Der Tab zeigt auch die nächsten Krankenhäuser und Kliniken.
+„Code kopieren“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügen kann. Der Tab zeigt auch die nächsten Krankenhäuser und Kliniken und auf Nyx I die Außenposten mit Krankenbett.
 
 Die Positionen bleiben auf deinem PC (`data\locate.json`), außer du gibst selbst einen Code weiter.
 
