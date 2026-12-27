@@ -2,6 +2,10 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.18.1 – 27.12.2026
+
+- Behoben: Die Standort-Taste tat im Spiel nichts, weil Star Citizen Tastenkürzel anderer Programme nicht durchlässt. Im laufenden Spiel erprobt: Der Chat geht auf, der Befehl wird abgeschickt und die Position kommt an. Noch nicht erprobt: Kurs und Entfernung auf einem Planeten und die Taste, während du am Boden liegst
+
 ## v0.18.0 – 27.12.2026
 
 - Neu: Karte im Tab „Hauling“. Sie zeigt die Route, die Orte und mit Live-Daten deinen Standort
