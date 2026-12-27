@@ -12,8 +12,8 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. Die Oberfläche
 2. Doppelklicken, der Browser öffnet http://localhost:8765/.
 3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Der Tab „Übersicht“ erklärt alle Funktionen.
 
-Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Beim ersten Start wird Internet für die Ortsdaten
-(UEX) gebraucht.
+Voraussetzungen: Windows 10/11 (64 Bit), sonst nichts zu installieren. Orte, Entfernungen und Frachtraum liest LogHauler
+aus dem installierten Spiel.
 
 LogHauler läuft als Symbol neben der Uhr, ohne eigenes Fenster (Windows versteckt es oft hinter dem Pfeil ^): Ein Klick öffnet die
 Seite, Rechtsklick → „Beenden“ schließt das Programm.
@@ -21,7 +21,7 @@ Seite, Rechtsklick → „Beenden“ schließt das Programm.
 Windows SmartScreen warnt eventuell, weil die Exe nicht signiert ist: „Weitere Informationen“ → „Trotzdem ausführen“.
 
 Optionen (z. B. über eine Verknüpfung): `-Root "E:\StarCitizen\LIVE"` falls das Spiel nicht gefunden wird,
-`-NoAutoShot`, `-NoScmdb`, `-NoRep`, `-NoLang`, `-NoUpdate`, `-Port 8766`, `-NoBrowser`, `-RefreshUex`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
+`-NoAutoShot`, `-NoScmdb`, `-NoRep`, `-NoLang`, `-NoUpdate`, `-Port 8766`, `-NoBrowser`, `-RefreshData`. Ausführliche Anleitung: `LIESMICH.txt` im Release.
 
 ## Updates
 
@@ -101,15 +101,22 @@ getrackten Auftrag und nicht alle Ziele; die Verträge kommen deshalb weiter aus
 `data\telemetry.key`, Sprünge und Auftragsdaten als Notiz in `data\jumps.jsonl` und `data\contracts.jsonl`, Kontostände in `data\money.jsonl`. „Ausschalten“ löscht
 die Passphrase, die Notizen kannst du jederzeit löschen.
 
+## Karte und „Letzter Tod“
+
+Der Tab „Hauling“ zeigt die Route auf einer Karte. Wenn du im Spiel am Boden liegst, drück die Standort-Taste (Einfg): LogHauler merkt sich die Stelle
+und zeigt Kurs und Entfernung zu deiner Leiche. Auf dem Rückweg die Taste noch einmal drücken. Das ist neu und im laufenden Spiel noch nicht erprobt.
+Die Positionen bleiben auf deinem PC (`data\locate.json`).
+
 ## Was das Tool macht und was nicht
 
-- Liest nur das `Game.log` samt `logbackups`, neue Screenshots, `user.cfg` und die Sprachdateien des Spiels (auch aus der `Data.p4k`) und, wenn eingerichtet, die Telemetry API. Kein Zugriff auf den Spielspeicher, nichts
-  wird ins Spiel eingespeist.
+- Liest nur das `Game.log` samt `logbackups`, neue Screenshots, `user.cfg` die Sprachdateien des Spiels, die Spieldaten in der `Data.p4k` und, wenn eingerichtet, die Telemetry API. Kein Zugriff auf den Spielspeicher.
 - Schreibt nur dann in den Spielordner, wenn du im Tab „Sprachdatei“ auf „Installieren“ klickst: die Sprachdatei
   `data\Localization\english\global.ini` und `g_language` in der `user.cfg`.
 - Drückt direkt nach dem Annehmen eines Vertrags mit fehlenden Abholorten einmal „Druck“ (Screenshot im Spiel),
   nur wenn Star Citizen im Vordergrund ist. Abschalten mit `-NoAutoShot`.
-- Die Texterkennung läuft lokal über Windows. Netzwerk: UEX-API (Ortsdaten), GitHub (Auftragsdaten für Ruf und
+- Schickt `/showlocation` in den Spielchat, wenn **du** die Standort-Taste (Einfg) drückst, nur wenn Star Citizen im Vordergrund ist. Solange das Spiel
+  läuft, werden kurze Texte in der Zwischenablage auf Koordinaten geprüft, alles andere wird ignoriert. Abschalten unter „Live“ → „Standort-Taste: Aus“.
+- Die Texterkennung läuft lokal über Windows. Netzwerk: GitHub (Auftragsdaten für Ruf und
   Blueprints, ca. 14 MB je Patch; StarStrings, neue LogHauler-Versionen) und, nur im Sync-Modus,
   ntfy.sh (Ende-zu-Ende verschlüsselt).
 
