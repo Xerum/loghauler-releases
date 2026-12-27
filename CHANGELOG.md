@@ -2,6 +2,11 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.28.1 – 27.12.2026
+
+- Im Feed stehen erhaltene Blueprints direkt in der Missionsmeldung und im Verlauf. Auch ein bereits sichtbares Popup wird ergänzt. LogHauler vergleicht den Empfangszeitpunkt mit dem Missionsende und prüft die möglichen Belohnungen. Ohne passenden Auftrag bleibt die Meldung separat.
+- Der Regler für die Kartenbreite steht jetzt oben in der Feed-Werkzeugleiste. Beim Ziehen ändert sich nur die Prozentanzeige. Die Karte passt sich beim Loslassen an.
+
 ## v0.28.0 – 27.12.2026
 
 - Die neun Ansichten sind jetzt in fünf Bereiche gegliedert. Unter **Cockpit** findest du Feed und Marker, unter **Fortschritt** Ruf, Blueprints und SCMDB. **System** enthält Übersicht und Sprachdatei. Hauling und Mining bleiben direkt erreichbar.
