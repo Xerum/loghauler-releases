@@ -2,6 +2,16 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.26.0 – 27.12.2026
+
+- Der 3D-Globus lädt die Oberflächen von 29 Planeten und Monden lokal aus den Spieldaten. „Auto“ wechselt mit Live-Daten zwischen Sternenkarte und Globus.
+- „Tag und Nacht“ zeigt die geschätzte Beleuchtung und den nächsten Sonnenaufgang oder Sonnenuntergang am Ziel. Nutze dafür auf rotierenden Himmelskörpern `/showlocation` an einem bekannten Ort.
+- Blende OM-1 bis OM-6 mit geschätzten Entfernungen ein. Mit „Messen“ kannst du zwei Punkte anklicken und Strecke und Flugzeit abschätzen.
+- Im Feed gibt es einen grafischen Kompass, Höhenmesser und eine Anzeige der Vertikalgeschwindigkeit. Speichere eigene Profile oder lass das Layout automatisch zwischen Kampf, Mining, Hauling und Allgemein wechseln.
+- Unter „Signaltöne“ kannst du Hinweise für neue Blueprints, abgeschlossene Aufträge und die Annäherung an ein Navigationsziel einschalten.
+- Der Tab „Blueprints“ zeigt deinen Fortschritt je Kategorie. Ein Klick auf einen fehlenden Blueprint sucht passende Aufträge.
+- Beim Hauling zeigt die Ladefolge, welche Fracht zuerst ins Schiff sollte. Die Nummer hinter # bezeichnet den Entladestopp.
+
 ## v0.25.0 – 27.12.2026
 
 - Im Feed kannst du den 3D-Globus drehen, zoomen und Ziele für die Navigation auswählen. Zum Ausrichten eines rotierenden Planeten brauchst du eine Positionsabfrage an einem bekannten Ort auf der Oberfläche.
