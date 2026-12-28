@@ -2,6 +2,11 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.37.0 – 28.12.2026
+
+- Fast alle Schiffe zeigen jetzt ein Modell aus deinen Spieldateien statt der schematischen Form. Neu sind 67 Rümpfe, darunter Centaurus, Asgard, Vanguard, Reclaimer, Hammerhead, Prospector, MOLE, RAFT, 400i und 600i. Du siehst sie im Schiffsstatus, in der drehbaren Ansicht, auf der Karte und im Overlay.
+- Centaurus und Asgard erscheinen mit Triebwerken, Türmen und weiteren Anbauteilen der Standardausstattung. Bei den anderen neuen Modellen siehst du nur den Rumpf, dort können Teile fehlen.
+
 ## v0.36.0 – 28.12.2026
 
 - Die Sternenkarte ist jetzt dreidimensional, im Feed und unter Hauling: Ziehen dreht die Ansicht, Ziehen mit der rechten Maustaste (oder Umschalt) verschiebt sie, das Mausrad zoomt. **3D** setzt den Blickwinkel zurück, **2D** zeigt die Draufsicht.
