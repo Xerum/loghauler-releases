@@ -40,9 +40,9 @@ einschalten, dann nur, solange Star Citizen nicht läuft. Geprüft wird beim Sta
 
 ## Sprache / Language
 
-Die Oberfläche gibt es auf Deutsch und Englisch, umschaltbar oben rechts unter „⚙ Anzeige“. Beim ersten Start richtet sie sich nach Windows.
+Die Oberfläche gibt es auf Deutsch und Englisch, umschaltbar oben rechts unter „Anzeige“. Beim ersten Start richtet sie sich nach Windows.
 
-The interface is available in German and English: “⚙ Anzeige” at the top right → “Sprache / Language”. At the first start it follows Windows. English manual: `MANUAL.txt` in the release.
+The interface is available in German and English: “Anzeige” at the top right → “Sprache / Language”. At the first start it follows Windows. English manual: `MANUAL.txt` in the release.
 
 ## Sicherung
 
@@ -152,7 +152,7 @@ LogHauler kann die offizielle Telemetry API des Spiels lesen: Die Route startet 
 Stopp, Ankunftszeit beim Quantumsprung und der Laderaum deines Schiffs als Vorschlag.
 
 1. Im Spiel unter Optionen → Comms, FOIP, VR & Head Tracking „Game Telemetry“ auf „Yes“ stellen und die Passphrase kopieren.
-2. Auf der LogHauler-Seite oben „📡 Live“ öffnen, einfügen und „Verbinden“ klicken.
+2. Auf der LogHauler-Seite oben „Live“ öffnen, einfügen und „Verbinden“ klicken.
 
 Bleibt die Anzeige auf „Spiel sendet nichts“, die Option im Spiel einmal aus- und wieder einschalten. Das Spiel liefert nur den gerade
 getrackten Auftrag und nicht alle Ziele; die Verträge kommen deshalb weiter aus dem `Game.log` und den Screenshots.
@@ -169,7 +169,7 @@ Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteh
 „Navigieren“ blendet im Spiel einen Pfeil und die Entfernung ein. Das Overlay ist ein eigenes, durchsichtiges Fenster über dem Spiel, Klicks gehen hindurch,
 am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
 meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints und zeigt Schiffsstatus, Quantumsprung und den nächsten Stopp.
-Welche Anzeigen erscheinen, wo sie stehen und wie groß sie sind, stellst du unter „Cockpit“ → „Overlay“ ein.
+Welche Anzeigen erscheinen, wo sie stehen und wie groß sie sind, dazu Akzentfarbe und Deckkraft, stellst du unter „Cockpit“ → „Overlay“ ein.
 
 „Code kopieren“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügen kann. Der Tab zeigt auch die nächsten Krankenhäuser und Kliniken und auf Nyx I die Außenposten mit Krankenbett.
 
