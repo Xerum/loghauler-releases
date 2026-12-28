@@ -54,8 +54,8 @@ Im Tab „Übersicht“ speichert „Sicherung speichern“ Blueprint-Liste, Ruf
 LogHauler meldet erhaltene Blueprints an die geöffnete Seite [scmdb.net](https://scmdb.net) (Protokoll des SCMDB Log Watchers,
 der dann nicht zusätzlich laufen darf). Einmalig dort anmelden und unter „Watcher“ „Enable Watcher“ einschalten; fragt der
 Browser nach dem Zugriff auf das lokale Netzwerk, zulassen. Blueprints der letzten 14 Tage werden nachgetragen. Übersetzte oder
-durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. Der Tab „SCMDB“ zeigt Status und Liste; dort lässt sich auch
-einstellen, dass LogHauler die Seite bei jedem Start mit öffnet.
+durch Mods (z. B. StarStrings) geänderte Namen übersetzt LogHauler zurück. Nach der ersten Verbindung zeigt
+die Kopfzeile, wie viele Blueprints noch offen sind. Ein Klick darauf öffnet den Tab „SCMDB“ mit der Liste.
 
 ## Ladefolge
 
@@ -124,7 +124,7 @@ Nach der Annahme zeigt der Feed die möglichen Belohnungen der konkreten Variant
 Der Tab „Blueprints“ führt eine Liste aller Blueprints, die du hast, und zeigt bei jedem Eintrag die Herkunft: Log, SCMDB oder von Hand.
 Die Etiketten lassen sich per Klick setzen und wegnehmen.
 Neue Blueprints kommen beim Spielen dazu, alte Logs werden beim Start gelesen. Was in keinem Log steht, ergänzt der Import von
-scmdb.net (dort im Profil „Export JSON“). Einträge lassen sich hinzufügen, entfernen und zurückholen.
+scmdb.net (dort im Profil „Export JSON“). Einträge lassen sich aus dem Katalog der Spieldaten hinzufügen, entfernen und zurückholen.
 
 Die **Materialliste** im selben Tab zählt zusammen, was du zum Herstellen brauchst, und zeigt, wo es die Erze gibt. Was du schon hast, trägst du selbst ein.
 
