@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.33.0 – 28.12.2026
+
+- Der Status der Live-Daten (**📡 Live**) steht jetzt in der Hauptleiste und ist in jedem Tab zu sehen, nicht mehr nur unter Hauling. Passphrase, Standort-Taste und Routenstart findest du im selben Menü wie bisher.
+- Das Overlay im Spiel hat einen eigenen Tab: **Cockpit → Overlay**. Er ersetzt die Einstellungen unter **⚙ Anzeige**. Änderungen gelten nach einem Klick auf „Speichern“, „Alle ausschalten“ schaltet jede Anzeige ab.
+- Die Kartenbreite im Feed änderst du durch Ziehen an der Trennlinie zwischen Karte und Ereignissen. Ein Doppelklick setzt sie zurück. Das ersetzt den Regler in der Leiste.
+
 ## v0.32.0 – 28.12.2026
 
 - Das Overlay im Spiel richtest du jetzt selbst ein: Unter **⚙ Anzeige → Overlay einrichten** wählst du die Anzeigen aus, ziehst sie an ihren Platz und stellst die Größe einzeln von 70 bis 150 % ein. Eine Vorschau zeigt Beispiele.
