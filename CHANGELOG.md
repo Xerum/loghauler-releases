@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.32.0 – 28.12.2026
+
+- Das Overlay im Spiel richtest du jetzt selbst ein: Unter **⚙ Anzeige → Overlay einrichten** wählst du die Anzeigen aus, ziehst sie an ihren Platz und stellst die Größe einzeln von 70 bis 150 % ein. Eine Vorschau zeigt Beispiele.
+- Neue Anzeigen im Overlay, anfangs ausgeschaltet: **Schiffsstatus** mit Schilden je Seite, Zustand und Treibstoff, **Quantumsprung** mit Ziel, Restzeit und Fortschritt sowie **Nächster Stopp** mit den Mengen zum Laden und Entladen.
+- Schiffsstatus und Quantumsprung brauchen Live-Daten. Für den nächsten Stopp und das Schiffsbild muss das Hauptfenster von LogHauler offen bleiben.
+
 ## v0.31.0 – 28.12.2026
 
 - Nach der ersten Watcher-Verbindung zeigt die Kopfzeile sofort, wie viele Blueprints für scmdb.net noch offen sind. Ein Klick auf den Status zeigt, welche es sind. Das ersetzt den Hinweis, der erst nach einer Woche erschien.
