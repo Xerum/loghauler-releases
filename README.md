@@ -140,11 +140,17 @@ und Begleitstoffe grün.
 
 ## Sprachdatei mit Blueprint-Markierung
 
-Der Tab „Sprachdatei“ installiert auf Wunsch [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken: englische
-Spieltexte mit Zusatzangaben, z. B. Klasse und Größe bei Komponenten. LogHauler lädt die Datei direkt vom GitHub-Release des Projekts,
-ergänzt Texte, die nach einem Patch noch fehlen, und markiert deine Blueprints: `[BP 4]` im Auftragstitel (4 fehlen, keine Markierung, wenn du alle hast),
-`[x]` in den Blueprint-Listen. Was du hast, kommt aus dem Tab „Blueprints“. Neue Blueprints und neue StarStrings-Versionen werden automatisch eingetragen (abschaltbar).
-Auf Wunsch fallen auch die internen Auftragsnamen („Debug Names“) am Ende der Beschreibungen weg. Zu sehen ist das nach einem Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
+Im Tab „Sprachdatei“ hast du zwei Möglichkeiten. Beide verwenden englische Spieltexte und markieren deine Blueprints:
+
+- **Aus Spieldaten erstellen** baut die Datei auf deinem PC aus den Originaltexten des Spiels, ohne Download. Aufträge zeigen Auszahlung, Ruf,
+  Wartezeit und mögliche Blueprints, Schiffskomponenten Klasse, Größe und Grad.
+- **StarStrings installieren** lädt [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken direkt vom GitHub-Release des Projekts und
+  ergänzt Texte, die nach einem Patch noch fehlen. Auf Wunsch fallen die internen Auftragsnamen („Debug Names“) am Ende der Beschreibungen weg.
+
+`[BP 4]` im Auftragstitel heißt: 4 fehlen. Ohne Markierung hast du alle. `[BP 4]*` heißt, dass nur manche Varianten des Auftrags Blueprints geben können.
+In den Blueprint-Listen steht `[x]` vor denen, die du hast. Was du hast, kommt aus dem Tab „Blueprints“.
+Neue Blueprints, Spielpatches und neue StarStrings-Versionen werden automatisch übernommen (abschaltbar). Zu sehen ist das nach einem
+Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
 
 ## Live-Daten aus dem Spiel (optional, ab Star Citizen 5.0)
 
@@ -178,7 +184,7 @@ Die Positionen bleiben auf deinem PC (`data\locate.json`), außer du gibst selbs
 ## Was das Tool macht und was nicht
 
 - Liest nur das `Game.log` samt `logbackups`, neue Screenshots, `user.cfg` die Sprachdateien des Spiels, die Spieldaten in der `Data.p4k` und, wenn eingerichtet, die Telemetry API. Kein Zugriff auf den Spielspeicher.
-- Schreibt nur dann in den Spielordner, wenn du im Tab „Sprachdatei“ auf „Installieren“ klickst: die Sprachdatei
+- Schreibt nur dann in den Spielordner, wenn du im Tab „Sprachdatei“ eine Sprachdatei erstellst oder installierst, danach auch zum Aktualisieren: die Sprachdatei
   `data\Localization\english\global.ini` und `g_language` in der `user.cfg`.
 - Drückt direkt nach dem Annehmen eines Vertrags mit fehlenden Abholorten einmal „Druck“ (Screenshot im Spiel),
   nur wenn Star Citizen im Vordergrund ist. Abschalten mit `-NoAutoShot`.
