@@ -2,6 +2,15 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.36.0 – 28.12.2026
+
+- Die Sternenkarte ist jetzt dreidimensional, im Feed und unter Hauling: Ziehen dreht die Ansicht, Ziehen mit der rechten Maustaste (oder Umschalt) verschiebt sie, das Mausrad zoomt. **3D** setzt den Blickwinkel zurück, **2D** zeigt die Draufsicht.
+- Planeten und Monde erscheinen auf der Karte mit ihrer Oberfläche, Stationen und Asteroiden als 3D-Modelle. Ein Klick auf eine Station oder einen Asteroiden zoomt heran.
+- Für viele Schiffe und Fahrzeuge zeigt LogHauler jetzt das Modell aus deinen Spieldateien: im Schiffsstatus, in der drehbaren Ansicht, auf der Karte und im Overlay. Varianten teilen sich teils einen Rumpf. Schiffe ohne passendes Modell, etwa Centaurus, bleiben schematisch.
+- Overlay: Schiffsstatus und Quantumsprung zeigen das Schiff jetzt als leuchtendes Hologramm mit den Schilden ringsum. Beide Anzeigen sind etwas größer als bisher, prüfe bei Bedarf die Position unter **Cockpit → Overlay**.
+- Sprachdatei aus Spieldaten: Die Auftragsbeschreibung listet Auszahlung und Ruf kompakter, sortiert nach der Zahl der Rufbelohnungen. Die Datei wird mit „Automatisch aktuell halten“ von selbst erneuert.
+- Behoben: In den Belohnungslisten der Sprachdatei erschienen Pfeile im Spiel als Kästchen. Mit StarStrings gilt das, sobald die Datei neu geschrieben wird. Änderungen siehst du nach einem Neustart des Spiels.
+
 ## v0.35.0 – 28.12.2026
 
 - Neu unter **System → Sprachdatei**: **Aus Spieldaten erstellen** baut die Sprachdatei auf deinem PC aus den englischen Originaltexten des Spiels, ohne Download. Aufträge zeigen damit Auszahlung, Ruf, Wartezeit und mögliche Blueprints, Schiffskomponenten Klasse, Größe und Grad.
