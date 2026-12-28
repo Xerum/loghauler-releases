@@ -69,7 +69,8 @@ zwischen Allgemein, Kampf, Mining und Hauling. Zu den Fluginstrumenten gehören 
 Optionale Signaltöne melden neue Blueprints, Auftragsabschlüsse und die Annäherung an ein Navigationsziel unter 1 km.
 
 Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
-Ziehe oder zoome, um die Ansicht selbst zu steuern. „Auto-Zoom“ schaltet die Automatik wieder ein.
+Die Sternenkarte ist dreidimensional: Ziehen dreht, Ziehen mit der rechten Maustaste verschiebt, das Mausrad zoomt. „2D“ zeigt die Draufsicht.
+Schiffe, Stationen und Asteroiden zeigt LogHauler, soweit vorhanden, mit den Modellen aus deinen Spieldateien. „Auto-Zoom“ schaltet die Automatik wieder ein.
 Du kannst die Karte ausblenden, auf volle Breite vergrößern oder das Dashboard im Vollbild öffnen.
 Die Kartenbreite änderst du durch Ziehen an der Trennlinie zwischen Karte und Ereignissen. Ein Doppelklick setzt sie zurück.
 Schriftgrößen und kompakte Bedienelemente lassen sich pro Profil einstellen.
