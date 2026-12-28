@@ -2,6 +2,14 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.34.0 – 28.12.2026
+
+- Drei neue Themes unter **Anzeige**: **RSI**, **Drake** und **Origin**.
+- Overlay: Für jede Anzeige stellst du Akzentfarbe und Deckkraft (10 bis 100 %) ein. Schiffsstatus und Quantumsprung haben eigene Farben und eine eigene Deckkraft, teilen sich aber weiter Position und Größe.
+- Meldungen im Overlay werden jetzt sanft ein- und ausgeblendet. Abschalten kannst du das unter **Cockpit → Overlay**.
+- Linienicons ersetzen die Emojis in der Hauptleiste, auf den Karten und in den Listen. Die Auswahl „Emoji“ für Laden und Entladen heißt jetzt „Linienicons“.
+- Die Balken in den Feed-Modulen gleiten zu neuen Werten. Sind die Animationen ausgeschaltet, steht auch die Bewegung im Overlay still.
+
 ## v0.33.0 – 28.12.2026
 
 - Der Status der Live-Daten (**📡 Live**) steht jetzt in der Hauptleiste und ist in jedem Tab zu sehen, nicht mehr nur unter Hauling. Passphrase, Standort-Taste und Routenstart findest du im selben Menü wie bisher.
