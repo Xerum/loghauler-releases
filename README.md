@@ -11,7 +11,7 @@ Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kiste
 
 ## Navigation
 
-- **Cockpit** enthält Feed und Marker.
+- **Cockpit** enthält Feed, Marker und Overlay.
 - **Hauling** und **Mining** erreichst du direkt.
 - **Fortschritt** bündelt Ruf, Blueprints und SCMDB.
 - **System** enthält die Sprachdatei und die Übersicht mit Schnellzugriffen, Updates, Sicherung und Handbuch.
@@ -71,7 +71,7 @@ Optionale Signaltöne melden neue Blueprints, Auftragsabschlüsse und die Annäh
 Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
 Ziehe oder zoome, um die Ansicht selbst zu steuern. „Auto-Zoom“ schaltet die Automatik wieder ein.
 Du kannst die Karte ausblenden, auf volle Breite vergrößern oder das Dashboard im Vollbild öffnen.
-Die Kartenbreite stellst du oben im Feed ein. Beim Ziehen siehst du den Prozentwert, beim Loslassen passt sich die Karte an.
+Die Kartenbreite änderst du durch Ziehen an der Trennlinie zwischen Karte und Ereignissen. Ein Doppelklick setzt sie zurück.
 Schriftgrößen und kompakte Bedienelemente lassen sich pro Profil einstellen.
 Unter „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren.
 Die Diagnose zeigt die letzte Tasteneingabe, das Alter der Koordinaten und mögliche Fehler bei der Abfrage.
@@ -169,7 +169,7 @@ Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteh
 „Navigieren“ blendet im Spiel einen Pfeil und die Entfernung ein. Das Overlay ist ein eigenes, durchsichtiges Fenster über dem Spiel, Klicks gehen hindurch,
 am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
 meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints und zeigt Schiffsstatus, Quantumsprung und den nächsten Stopp.
-Welche Anzeigen erscheinen, wo sie stehen und wie groß sie sind, stellst du unter „⚙ Anzeige“ → „Overlay einrichten“ ein.
+Welche Anzeigen erscheinen, wo sie stehen und wie groß sie sind, stellst du unter „Cockpit“ → „Overlay“ ein.
 
 „Code kopieren“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügen kann. Der Tab zeigt auch die nächsten Krankenhäuser und Kliniken und auf Nyx I die Außenposten mit Krankenbett.
 
