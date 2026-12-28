@@ -2,6 +2,10 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.29.1 – 28.12.2026
+
+- Behoben: Beim Start des Desktop-Fensters konnte der Fehler 0x8000000E erscheinen.
+
 ## v0.29.0 – 27.12.2026
 
 - LogHauler öffnet ein eigenes Windows-Fenster mit einklappbarer Navigation, animiertem Feed, fließendem Kartenzoom und separaten Fenstern für Feed und Marker. Animationen lassen sich abschalten.
