@@ -168,7 +168,8 @@ Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteh
 
 „Navigieren“ blendet im Spiel einen Pfeil und die Entfernung ein. Das Overlay ist ein eigenes, durchsichtiges Fenster über dem Spiel, Klicks gehen hindurch,
 am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
-meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints („⚙ Anzeige“ → „Overlay im Spiel“).
+meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints und zeigt Schiffsstatus, Quantumsprung und den nächsten Stopp.
+Welche Anzeigen erscheinen, wo sie stehen und wie groß sie sind, stellst du unter „⚙ Anzeige“ → „Overlay einrichten“ ein.
 
 „Code kopieren“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügen kann. Der Tab zeigt auch die nächsten Krankenhäuser und Kliniken und auf Nyx I die Außenposten mit Krankenbett.
 
