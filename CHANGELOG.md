@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.30.0 – 28.12.2026
+
+- Die Sprungzeiten stammen jetzt aus deinen eigenen Sprüngen. Mit Live-Telemetrie lernt LogHauler sie pro Schiffstyp und nutzt sie im Hauling und auf der Sternenkarte. Dafür sind zwei passende Sprünge nötig. Bis dahin, ohne Live-Verbindung und als Sync-Host gilt der gewählte Antrieb. Die Messwerte bleiben auf deinem PC.
+- Neues Feed-Modul **Schiffsstatus**: Schilde je Seite, Gesamtzustand, Wasserstoff und Quantentreibstoff rund um ein schematisches Modell deines Schiffs. Ein Klick auf das Modell öffnet eine 3D-Ansicht zum Drehen und Zoomen.
+- Beim Quantensprung zeigt die Sternenkarte dein Schiff in Richtung Ziel. Die 118 Schiffsformen sind vereinfachte Zeichnungen, keine Modelle aus dem Spiel.
+
 ## v0.29.1 – 28.12.2026
 
 - Behoben: Beim Start des Desktop-Fensters konnte der Fehler 0x8000000E erscheinen.
