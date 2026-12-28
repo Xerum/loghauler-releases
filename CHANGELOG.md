@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.31.0 – 28.12.2026
+
+- Nach der ersten Watcher-Verbindung zeigt die Kopfzeile sofort, wie viele Blueprints für scmdb.net noch offen sind. Ein Klick auf den Status zeigt, welche es sind. Das ersetzt den Hinweis, der erst nach einer Woche erschien.
+- Die Option, scmdb.net beim Start von LogHauler mit zu öffnen, entfällt. Öffne die Seite im Tab **SCMDB**, wenn etwas offen ist.
+- Blueprints fügst du jetzt aus einem Katalog der Spielrezepte und Auftragsbelohnungen hinzu. So landen keine Tippfehler mehr in deiner Liste. Der SCMDB-Import überspringt unbekannte Namen und lässt dann alle bisherigen Haken stehen.
+
 ## v0.30.0 – 28.12.2026
 
 - Die Sprungzeiten stammen jetzt aus deinen eigenen Sprüngen. Mit Live-Telemetrie lernt LogHauler sie pro Schiffstyp und nutzt sie im Hauling und auf der Sternenkarte. Dafür sind zwei passende Sprünge nötig. Bis dahin, ohne Live-Verbindung und als Sync-Host gilt der gewählte Antrieb. Die Messwerte bleiben auf deinem PC.
