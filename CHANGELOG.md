@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.35.0 – 28.12.2026
+
+- Neu unter **System → Sprachdatei**: **Aus Spieldaten erstellen** baut die Sprachdatei auf deinem PC aus den englischen Originaltexten des Spiels, ohne Download. Aufträge zeigen damit Auszahlung, Ruf, Wartezeit und mögliche Blueprints, Schiffskomponenten Klasse, Größe und Grad.
+- Mit „Automatisch aktuell halten“ wird die erstellte Datei nach einem Spielpatch erneuert und neue Blueprints werden markiert. Eine installierte StarStrings-Datei bleibt aktiv, bis du wechselst. Änderungen siehst du nach einem Neustart des Spiels.
+- StarStrings: Titel mit mehreren Rufwerten zeigen jetzt die Spanne, der Blueprint-Hinweis steht davor. In der Beschreibung steht, welche Auszahlung zu welchem Ruf gehört. `[BP]*` bedeutet, dass nur manche Varianten einen Blueprint geben können.
+- StarStrings: Auftragstitel, die nur in von CIG als unfertig markierten Aufträgen vorkommen, zeigen jetzt ebenfalls die Zahl fehlender Blueprints.
+
 ## v0.34.0 – 28.12.2026
 
 - Drei neue Themes unter **Anzeige**: **RSI**, **Drake** und **Origin**.
