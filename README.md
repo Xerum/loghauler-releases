@@ -6,7 +6,7 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. LogHauler öffn
 
 **[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ca. 57 MB, .NET ist enthalten)
 
-Unter **Hauling → Frachtraum** siehst du einen drehbaren Beladevorschlag für jeden Halt.
+Unter **Hauling → Frachtraum** siehst du einen Beladevorschlag für jeden Halt, als drehbare 3D-Ansicht mit den Frachtkisten aus dem Spiel.
 Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
 
 ## Navigation
