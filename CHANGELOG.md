@@ -2,6 +2,14 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.41.0 – 29.12.2026
+
+- Sprachdatei: In der Hauptleiste steht jetzt **Sprachdatei nicht aktuell**, wenn die Datei neu geschrieben werden sollte, und **Star Citizen neu starten**, wenn das Spiel noch den alten Stand verwendet. Ein Klick darauf öffnet den Tab.
+- **System → Sprachdatei** zeigt, wie viele Blueprint-Markierungen in der Datei noch fehlen und wie viele sich seit dem Spielstart geändert haben, dazu die Zeitpunkte des letzten Spielstarts und des letzten Abgleichs. Eine bereits vorhandene Datei muss dafür einmal neu geschrieben werden.
+- Neue Option **Offene Markierungen beim Beenden von Star Citizen oder LogHauler schreiben**, anfangs aus. Neue Blueprints werden damit gesammelt nachgetragen, wenn du das Spiel oder LogHauler schließt, auch ohne „Automatisch aktuell halten“.
+- Quantum-Leiste im Overlay: Kurze, langsame Sprünge in der Nähe eines Planeten oder Mondes rechnen jetzt mit der niedrigeren Geschwindigkeit und Beschleunigung des Antriebs. LogHauler erkennt sie an Strecke, Restzeit und Tempo, weil das Spiel die Sprungart nicht meldet. Solange das nicht eindeutig ist, erscheint keine Höchstgeschwindigkeit.
+- Nach dem Update liest LogHauler die Spieldaten einmal neu ein, das dauert beim ersten Start einen Moment.
+
 ## v0.40.0 – 29.12.2026
 
 - Ein Rechtsklick auf eine **Station**, einen **Marker** oder einen **Blueprint** öffnet ein Menü mit passenden Aktionen. Das geht auf der Karte und in den Listen, mit der Tastatur über Umschalt + F10.
