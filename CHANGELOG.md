@@ -2,6 +2,16 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.39.0 – 29.12.2026
+
+- Der Feed heißt jetzt **Übersicht** und ist weiterhin die erste Seite unter **Cockpit**. Die bisherige Übersicht unter System heißt **Hilfe & Sicherung**. **SCMDB** ist von Fortschritt zu **System** umgezogen.
+- **Hauling** und **Mining** haben in der Navigation Einträge, die zu einem Abschnitt springen, etwa Route, Aufträge oder 3D-Frachtraum. **Fortschritt → Herstellung** führt direkt zur Materialliste.
+- **Hauling** zeigt über der Route eine Karte mit dem nächsten Halt: Flugzeit, was du ablädst und lädst und wie voll der Frachtraum danach ist.
+- Ladesymbole, Layout und Rechenzeit sind von **Anzeige** zu den **Routeneinstellungen** unter Hauling umgezogen. Eine geänderte Rechenzeit berechnet die Route jetzt sofort neu.
+- Cockpit: Profil, Module, Signaltöne und automatisches Layout liegen gesammelt unter **Einstellungen**, **Kompakt** schaltest du direkt um. **Standard wiederherstellen** setzt ein mitgeliefertes Profil zurück. Stationen, Krankenbetten und Flugspur findest du unter **Ebenen**.
+- **Neu zählen** lässt sich zehn Sekunden lang rückgängig machen und löscht die Flugspur nicht mehr mit. Dafür gibt es im selben Menü **•••** den eigenen Punkt **Flugspur löschen**.
+- Die Kartenknöpfe **3D** und **2D** heißen jetzt **Perspektive** und **Draufsicht**, der aktive ist hervorgehoben.
+
 ## v0.38.0 – 29.12.2026
 
 - **Hauling → Frachtraum** zeigt jetzt echte Frachtkisten in 3D, mit den Modellen aus deinen Spieldateien. Ziehen dreht die Ansicht, Ziehen mit Umschalt oder der rechten Maustaste verschiebt sie, das Mausrad zoomt. **Draufsicht** und **Ansicht zurücksetzen** stellen den Blickwinkel ein. Wählst du ein Ziel, verschwindet die übrige Fracht und die Ansicht wechselt zu einem Raster mit dieser Lieferung. Die Liste folgt der Entladereihenfolge.
