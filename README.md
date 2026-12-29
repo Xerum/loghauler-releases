@@ -80,7 +80,7 @@ Schriftgrößen und kompakte Bedienelemente lassen sich pro Profil einstellen.
 Unter „Einstellungen“ → „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren.
 Die Diagnose zeigt die letzte Tasteneingabe, das Alter der Koordinaten und mögliche Fehler bei der Abfrage.
 
-Über **Marker** öffnest du Jumptown, Raven’s Roost, Paradise Cove und Echo Island direkt auf dem Globus.
+Über **Marker** navigierst du zu Jumptown, Raven’s Roost, Paradise Cove und Echo Island oder öffnest sie auf dem Globus.
 Die Liste zeigt zu jedem Ziel den nächsten Orbitmarker und die geschätzte Entfernung.
 
 Auf dem **3D-Globus** kannst du Planeten und Monde drehen, zoomen und Navigationsziele auswählen.
@@ -137,6 +137,10 @@ Die **Materialliste** im selben Tab zählt zusammen, was du zum Herstellen brauc
 Der Tab „Mining“ nennt zum Scanwert das Erz und die Zahl der Steine und zeigt, wo es welches Erz gibt. Edelsteine für den Abbau von Hand oder mit dem
 Fahrzeug haben alle denselben Scanwert und lassen sich nicht unterscheiden.
 
+Der optionale **RS-Scanner** liest den Scanwert im Scanmodus direkt vom Bildschirm und zeigt die passenden Erze unter Mining, im Overlay und auf Wunsch im Feed.
+Du legst per Taste einmal pro Schiff und Auflösung fest, wo die Ziffern stehen. Wunschliste und fehlende Blueprint-Materialien werden hervorgehoben.
+Die Automatik braucht Live-Daten, ein einzelner Scan geht auch per Taste. Die Erkennung kann Fehler machen.
+
 Mit **Abbaugebiete finden** in der Materialliste siehst du bis zu fünf Gebiete für die Materialien, die dir noch fehlen.
 Du kannst nach der Zahl der gesuchten Materialien oder nach der Luftlinie von deinem Standort über das Gebiet zur nächsten
 Raffinerie im selben System sortieren. Klick auf ein Gebiet, um den Scanner darauf einzustellen. Er markiert gesuchte Erze
@@ -190,6 +194,8 @@ Die Positionen bleiben auf deinem PC (`data\locate.json`), außer du gibst selbs
 ## Was das Tool macht und was nicht
 
 - Liest nur das `Game.log` samt `logbackups`, neue Screenshots, `user.cfg` die Sprachdateien des Spiels, die Spieldaten in der `Data.p4k` und, wenn eingerichtet, die Telemetry API. Kein Zugriff auf den Spielspeicher.
+- Liest mit eingeschaltetem RS-Scanner (anfangs aus) alle 500 ms den von dir gewählten Bildausschnitt, nur wenn Star Citizen im Vordergrund ist.
+  Beim Festlegen des Bereichs entsteht ein Standbild des Spielfensters. Alle Bilder bleiben im Arbeitsspeicher und werden nicht gespeichert.
 - Schreibt nur dann in den Spielordner, wenn du im Tab „Sprachdatei“ eine Sprachdatei erstellst oder installierst, danach auch zum Aktualisieren: die Sprachdatei
   `data\Localization\english\global.ini` und `g_language` in der `user.cfg`.
 - Drückt direkt nach dem Annehmen eines Vertrags mit fehlenden Abholorten einmal „Druck“ (Screenshot im Spiel),
