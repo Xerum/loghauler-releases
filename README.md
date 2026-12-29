@@ -16,6 +16,9 @@ Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kiste
 - **Fortschritt** bündelt Ruf, Blueprints und Herstellung.
 - **System** enthält „Hilfe & Sicherung“ mit Schnellzugriffen, Updates und Handbuch, die Sprachdatei und SCMDB.
 
+Ein Rechtsklick auf Stationen, Marker und Blueprints öffnet ein Menü mit passenden Aktionen, zum Beispiel „Auf Karte zentrieren“,
+„Als Routenstart verwenden“ oder „Aufträge suchen“.
+
 ## Start
 
 1. `LogHauler.exe` in einen eigenen Ordner legen (daneben wird `data\` angelegt).
