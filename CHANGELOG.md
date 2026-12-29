@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.42.0 – 29.12.2026
+
+- Neu: **Auto-Walk**, anfangs aus. Unter **Live** wählst du eine Taste (F1 bis F12, Ziffernblock, Maus 4 oder 5). Einmal drücken hält W, erneut drücken lässt W los. Auch W, S, Esc, Enter, Tab oder ein Fensterwechsel beenden ihn. Eine kleine Anzeige unten in der Mitte zeigt, dass er aktiv ist.
+- Auto-Walk reagiert nur auf deine Tasten und nutzt keine Live-Daten, prüft also nicht, ob du zu Fuß bist. Ob CIG solche Hilfen erlaubt, ist nicht geklärt. Nutzung auf eigenes Risiko.
+- Overlay: Die Quantum-Leiste ist jetzt eisblau statt gold. Beim Sprung ziehen Lichtspuren am Schiff vorbei. Auch die Vorschau unter **Cockpit → Overlay** zeigt die Animation. Bei ausgeschalteten Animationen steht sie still.
+
 ## v0.41.0 – 29.12.2026
 
 - Sprachdatei: In der Hauptleiste steht jetzt **Sprachdatei nicht aktuell**, wenn die Datei neu geschrieben werden sollte, und **Star Citizen neu starten**, wenn das Spiel noch den alten Stand verwendet. Ein Klick darauf öffnet den Tab.
