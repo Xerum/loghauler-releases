@@ -7,7 +7,7 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. LogHauler öffn
 **[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ca. 57 MB, .NET ist enthalten)
 
 Unter **Hauling → 3D-Frachtraum** siehst du einen Beladevorschlag für jeden Halt, als drehbare 3D-Ansicht mit den Frachtkisten aus dem Spiel.
-Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
+Bug, Heck, Backbord und Steuerbord sind schematisch beschriftet. Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
 
 ## Navigation
 
@@ -148,17 +148,19 @@ und Begleitstoffe grün.
 
 ## Sprachdatei mit Blueprint-Markierung
 
-Im Tab „Sprachdatei“ hast du zwei Möglichkeiten. Beide verwenden englische Spieltexte und markieren deine Blueprints:
+Im Tab „Sprachdatei“ wählst du zwischen zwei Quellen. Beide verwenden englische Spieltexte und markieren auf Wunsch deine Blueprints:
 
-- **Aus Spieldaten erstellen** baut die Datei auf deinem PC aus den Originaltexten des Spiels, ohne Download. Aufträge zeigen Auszahlung, Ruf,
+- **LogHauler** baut die Datei auf deinem PC aus den Originaltexten des Spiels, ohne Download. Aufträge zeigen Auszahlung, Ruf,
   Wartezeit und mögliche Blueprints, Schiffskomponenten Klasse, Größe und Grad.
-- **StarStrings installieren** lädt [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken direkt vom GitHub-Release des Projekts und
+- **MrKraken · StarStrings** lädt [StarStrings](https://github.com/MrKraken/StarStrings) von MrKraken direkt vom GitHub-Release des Projekts und
   ergänzt Texte, die nach einem Patch noch fehlen. Auf Wunsch fallen die internen Auftragsnamen („Debug Names“) am Ende der Beschreibungen weg.
+
+Eine Vorschau zeigt die gewählten Optionen an einem Beispielauftrag. Erst der Button darunter übernimmt sie.
 
 `[BP 4]` im Auftragstitel heißt: 4 fehlen. Ohne Markierung hast du alle. `[BP 4]*` heißt, dass nur manche Varianten des Auftrags Blueprints geben können.
 In den Blueprint-Listen steht `[x]` vor denen, die du hast. Was du hast, kommt aus dem Tab „Blueprints“.
 Neue Blueprints, Spielpatches und neue StarStrings-Versionen werden automatisch übernommen (abschaltbar). Zu sehen ist das nach einem
-Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
+Neustart des Spiels. „Sprachdatei entfernen“ stellt den vorherigen Zustand wieder her.
 Die Hauptleiste meldet, wenn die Datei nicht aktuell ist oder das Spiel neu gestartet werden muss. Auf Wunsch schreibt LogHauler
 offene Markierungen erst beim Beenden von Star Citizen oder LogHauler.
 
