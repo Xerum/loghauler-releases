@@ -2,6 +2,17 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.43.0 – 29.12.2026
+
+- Neu: **RS-Scanner** unter **Mining**, anfangs aus. LogHauler liest im Scanmodus den RS-Wert vom Bildschirm und nennt die passenden Erze mit der Zahl der Steine. Lege eine Taste für **Scanbereich festlegen** fest, drücke sie im Spiel und ziehe einen Rahmen um die Ziffern, einmal pro Schiff und Auflösung.
+- Der Scanner liest mit Live-Daten automatisch oder per Taste mit **Einmal scannen**. Im Mining-Modus pausiert er. Die Texterkennung läuft lokal über Windows, die Bilder bleiben im Arbeitsspeicher. Nötig sind das Desktop-Fenster und Star Citizen im randlosen Modus.
+- Auf Wunsch erscheinen Scans im Overlay (Modul **Mining-Scans**) und im Feed. Eine Erz-Wunschliste und fehlende Blueprint-Materialien werden hervorgehoben, wahlweise mit Ton bei seltenen oder gesuchten Erzen.
+- Erze haben jetzt Symbole. LogHauler erzeugt sie auf deinem PC aus den Modellen und Farben der Spieldateien.
+- **Jumptown, Raven's Roost, Paradise Cove und Echo Island**: **Navigieren** geht jetzt direkt aus der Liste und vom 3D-Globus, ohne eigenen Marker. Der Kurs erscheint nach einem `/showlocation` an einem bekannten Ort auf der Oberfläche desselben Planeten oder Mondes.
+- Ist das Navigations-Overlay ausgeschaltet, öffnet **Navigieren** die Navigation im eigenen Fenster.
+- **Auto-Walk**: Mit **Taste festlegen** wählst du fast jede Einzeltaste oder Maustaste 3 bis 5. Deine bisherige Taste bleibt erhalten.
+- Der Scanner ist im laufenden Spiel noch nicht getestet. Erkennung und Zuordnung können falsch sein.
+
 ## v0.42.0 – 29.12.2026
 
 - Neu: **Auto-Walk**, anfangs aus. Unter **Live** wählst du eine Taste (F1 bis F12, Ziffernblock, Maus 4 oder 5). Einmal drücken hält W, erneut drücken lässt W los. Auch W, S, Esc, Enter, Tab oder ein Fensterwechsel beenden ihn. Eine kleine Anzeige unten in der Mitte zeigt, dass er aktiv ist.
