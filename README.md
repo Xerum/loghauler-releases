@@ -155,6 +155,8 @@ Im Tab „Sprachdatei“ hast du zwei Möglichkeiten. Beide verwenden englische 
 In den Blueprint-Listen steht `[x]` vor denen, die du hast. Was du hast, kommt aus dem Tab „Blueprints“.
 Neue Blueprints, Spielpatches und neue StarStrings-Versionen werden automatisch übernommen (abschaltbar). Zu sehen ist das nach einem
 Neustart des Spiels. „Entfernen“ stellt den vorherigen Zustand wieder her.
+Die Hauptleiste meldet, wenn die Datei nicht aktuell ist oder das Spiel neu gestartet werden muss. Auf Wunsch schreibt LogHauler
+offene Markierungen erst beim Beenden von Star Citizen oder LogHauler.
 
 ## Live-Daten aus dem Spiel (optional, ab Star Citizen 5.0)
 
