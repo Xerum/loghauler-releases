@@ -6,21 +6,21 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. LogHauler öffn
 
 **[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ca. 57 MB, .NET ist enthalten)
 
-Unter **Hauling → Frachtraum** siehst du einen Beladevorschlag für jeden Halt, als drehbare 3D-Ansicht mit den Frachtkisten aus dem Spiel.
+Unter **Hauling → 3D-Frachtraum** siehst du einen Beladevorschlag für jeden Halt, als drehbare 3D-Ansicht mit den Frachtkisten aus dem Spiel.
 Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
 
 ## Navigation
 
-- **Cockpit** enthält Feed, Marker und Overlay.
-- **Hauling** und **Mining** erreichst du direkt.
-- **Fortschritt** bündelt Ruf, Blueprints und SCMDB.
-- **System** enthält die Sprachdatei und die Übersicht mit Schnellzugriffen, Updates, Sicherung und Handbuch.
+- **Cockpit** enthält Übersicht, Marker und Overlay.
+- **Hauling** und **Mining** erreichst du direkt, die Einträge darunter springen zum passenden Abschnitt.
+- **Fortschritt** bündelt Ruf, Blueprints und Herstellung.
+- **System** enthält „Hilfe & Sicherung“ mit Schnellzugriffen, Updates und Handbuch, die Sprachdatei und SCMDB.
 
 ## Start
 
 1. `LogHauler.exe` in einen eigenen Ordner legen (daneben wird `data\` angelegt).
 2. Doppelklicken, um das Hauptfenster zu öffnen.
-3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Das Handbuch findest du unter **System → Übersicht**.
+3. Im Tab „Hauling“ die Kapazität (SCU) eintragen und im Spiel Verträge annehmen. Sie erscheinen automatisch. Das Handbuch findest du unter **System → Hilfe & Sicherung**.
 
 Voraussetzungen: Windows 10/11 (64 Bit) mit Microsoft Edge WebView2 Runtime für das Desktop-Fenster. Orte, Entfernungen, Frachtraum, Aufträge, Erze und
 Rezepte liest LogHauler aus dem installierten Spiel.
@@ -35,7 +35,7 @@ Optionen (z. B. über eine Verknüpfung): `-Root "E:\StarCitizen\LIVE"` falls da
 ## Updates
 
 Ab v0.9.0 meldet LogHauler neue Versionen selbst: Oben auf der Seite erscheint „Update auf v…“. Ein Klick lädt die Version von hier,
-vergleicht die Prüfsumme, tauscht die Exe aus und startet LogHauler neu. Im Tab „Übersicht“ lässt sich das auch automatisch
+vergleicht die Prüfsumme, tauscht die Exe aus und startet LogHauler neu. Unter **System → Hilfe & Sicherung** lässt sich das auch automatisch
 einschalten, dann nur, solange Star Citizen nicht läuft. Geprüft wird beim Start und alle sechs Stunden.
 
 ## Sprache / Language
@@ -46,7 +46,7 @@ The interface is available in German and English: “Anzeige” at the top right
 
 ## Sicherung
 
-Im Tab „Übersicht“ speichert „Sicherung speichern“ Blueprint-Liste, Ruf, Kontostände, Korrekturen und Einstellungen in eine Zip-Datei.
+Unter **System → Hilfe & Sicherung** speichert „Sicherung speichern“ Blueprint-Liste, Ruf, Kontostände, Korrekturen und Einstellungen in eine Zip-Datei.
 „Sicherung einspielen“ holt sie zurück, auch auf einem anderen PC. Nicht enthalten sind Telemetry-Passphrase, Sync-Code und Sprachdatei.
 
 ## Blueprints auf scmdb.net automatisch abhaken
@@ -62,19 +62,19 @@ die Kopfzeile, wie viele Blueprints noch offen sind. Ein Klick darauf öffnet de
 Die Hauling-Route nummeriert die Ladung an jedem Abholort. Verstaue Lieferungen für spätere Stopps zuerst und halte
 die nächsten Lieferungen zugänglich. Die Zahl hinter # bezeichnet den Entladestopp.
 
-## Feed
+## Cockpit-Übersicht
 
-„Speichern unter“ legt ein eigenes Dashboard-Profil an. „Automatisches Layout“ wählt anhand von Auftrag, Schiff und Route
+„Einstellungen“ → „Speichern unter“ legt ein eigenes Dashboard-Profil an. „Automatisches Layout“ wählt anhand von Auftrag, Schiff und Route
 zwischen Allgemein, Kampf, Mining und Hauling. Zu den Fluginstrumenten gehören Kompass, Höhenmesser und Vertikalgeschwindigkeit.
 Optionale Signaltöne melden neue Blueprints, Auftragsabschlüsse und die Annäherung an ein Navigationsziel unter 1 km.
 
-Die Karte neben dem Feed zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
-Die Sternenkarte ist dreidimensional: Ziehen dreht, Ziehen mit der rechten Maustaste verschiebt, das Mausrad zoomt. „2D“ zeigt die Draufsicht.
+Die Karte neben den Ereignissen zeigt mit Live-Daten beim Quantum-Sprung die Strecke und bei Ankunft die Umgebung.
+Die Sternenkarte ist dreidimensional: Ziehen dreht, Ziehen mit der rechten Maustaste verschiebt, das Mausrad zoomt. „Draufsicht“ zeigt sie von oben.
 Schiffe, Stationen und Asteroiden zeigt LogHauler, soweit vorhanden, mit den Modellen aus deinen Spieldateien. „Auto-Zoom“ schaltet die Automatik wieder ein.
 Du kannst die Karte ausblenden, auf volle Breite vergrößern oder das Dashboard im Vollbild öffnen.
 Die Kartenbreite änderst du durch Ziehen an der Trennlinie zwischen Karte und Ereignissen. Ein Doppelklick setzt sie zurück.
 Schriftgrößen und kompakte Bedienelemente lassen sich pro Profil einstellen.
-Unter „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren.
+Unter „Einstellungen“ → „Module“ kannst du die Karte rechts anordnen und Fluginstrumente, Quantumsprung, verfolgten Auftrag und Standortdiagnose einblenden, sortieren und skalieren.
 Die Diagnose zeigt die letzte Tasteneingabe, das Alter der Koordinaten und mögliche Fehler bei der Abfrage.
 
 Über **Marker** öffnest du Jumptown, Raven’s Roost, Paradise Cove und Echo Island direkt auf dem Globus.
@@ -86,10 +86,10 @@ LogHauler liest die Oberflächen lokal aus deinen Spieldaten. „Auto“ wechsel
 Sonnenaufgang und Sonnenuntergang sind Näherungen.
 Zum Ausrichten eines rotierenden Planeten nutze `/showlocation` an einem bekannten Ort auf der Oberfläche.
 Die Flugspur zeigt Positionsabfragen in Grün, geschätzte Wege in Orange und Verbindungen zwischen bekannten Orten in Blau.
-Stationen, Krankenbetten und Flugspur lassen sich einzeln einblenden. Die Entfernung zum nächsten
+Stationen, Krankenbetten und Flugspur lassen sich unter „Ebenen“ einzeln einblenden. Die Entfernung zum nächsten
 Krankenbett auf Nyx I bezieht sich auf dein letztes `/showlocation`.
 
-Der Tab „Feed“ ist ein Log mit dem Neuesten oben: abgeschlossene Aufträge mit Lohn, Dauer, Ruf und Aufstiegen, dazu erhaltene
+Die Ereignisse sind ein Log mit dem Neuesten oben: abgeschlossene Aufträge mit Lohn, Dauer, Ruf und Aufstiegen, dazu erhaltene
 Blueprints. Neues erscheint erst groß als Popup und wandert dann ins Log. Erhaltene Blueprints stehen direkt in der
 Missionsmeldung, wenn Empfangszeit und mögliche Belohnungen zum Auftrag passen. Eine Zeile darüber zeigt die Werte der Sitzung
 (Aufträge, Ruf und Lohn pro Stunde), aufgeklappt auch, was je Fraktion bis zum nächsten Rang fehlt.
@@ -118,7 +118,7 @@ fehlenden Blueprint, um direkt nach passenden Aufträgen zu suchen.
 
 Im Tab „Blueprints“ findest du Aufträge für fehlende Blueprints. Suche nach Blueprint, Auftrag oder Fraktion und sortiere nach
 fehlenden Blueprints, Anteil passender Varianten oder Lohn. Die Anzahl der Varianten sagt nichts über die Dropchance aus.
-Nach der Annahme zeigt der Feed die möglichen Belohnungen der konkreten Variante.
+Nach der Annahme zeigt die Cockpit-Übersicht die möglichen Belohnungen der konkreten Variante.
 
 ## Eigene Blueprint-Liste
 
