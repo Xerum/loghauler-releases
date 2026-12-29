@@ -2,6 +2,15 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.40.0 – 29.12.2026
+
+- Ein Rechtsklick auf eine **Station**, einen **Marker** oder einen **Blueprint** öffnet ein Menü mit passenden Aktionen. Das geht auf der Karte und in den Listen, mit der Tastatur über Umschalt + F10.
+- Stationen: **Auf Karte zentrieren** und **Als Routenstart verwenden**. Der zweite Punkt fehlt, solange die Route an deinem Live-Standort beginnt oder du im Sync einem Host folgst.
+- Marker: navigieren, eigenes Fenster öffnen, Code kopieren, in der Liste anzeigen und umbenennen. Aktionen, die genaue Koordinaten brauchen, erscheinen nur, wenn der Marker welche hat.
+- Blueprints: zur Materialliste hinzufügen und **Aufträge suchen** für alle, die dir noch fehlen. In jedem Menü gibt es außerdem **Namen kopieren**.
+- Hinweise erscheinen jetzt im Stil des gewählten Themes, auch auf der Karte und bei Bedienung mit der Tastatur.
+- Während Daten geladen werden, zeigen animierte Platzhalter, wo sie erscheinen. Bei ausgeschalteten Animationen stehen sie still.
+
 ## v0.39.0 – 29.12.2026
 
 - Der Feed heißt jetzt **Übersicht** und ist weiterhin die erste Seite unter **Cockpit**. Die bisherige Übersicht unter System heißt **Hilfe & Sicherung**. **SCMDB** ist von Fortschritt zu **System** umgezogen.
