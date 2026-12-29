@@ -2,6 +2,14 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.38.0 – 29.12.2026
+
+- **Hauling → Frachtraum** zeigt jetzt echte Frachtkisten in 3D, mit den Modellen aus deinen Spieldateien. Ziehen dreht die Ansicht, Ziehen mit Umschalt oder der rechten Maustaste verschiebt sie, das Mausrad zoomt. **Draufsicht** und **Ansicht zurücksetzen** stellen den Blickwinkel ein. Wählst du ein Ziel, verschwindet die übrige Fracht und die Ansicht wechselt zu einem Raster mit dieser Lieferung. Die Liste folgt der Entladereihenfolge.
+- Overlay: Der Quantumsprung ist jetzt eine breite Leiste mit Restzeit, Reststrecke, Geschwindigkeit, Beschleunigung, Flugphase und Geschwindigkeitskurve. Geschwindigkeit und Beschleunigung werden aus den Live-Daten berechnet.
+- Die Leiste erkennt den Quantumantrieb nach mindestens zwei abgeschlossenen Sprüngen mit passenden Messwerten. Ein „~“ kennzeichnet erkannte Werte. Sind die Messwerte nicht eindeutig, erscheint kein Name.
+- Die Quantum-Leiste hat eine eigene Position und Größe, unabhängig vom Schiffsstatus. Sie startet oberhalb der Bildschirmmitte, prüfe die Position unter **Cockpit → Overlay**.
+- Nach dem Update liest LogHauler die Spieldaten einmal neu ein, das dauert beim ersten Start einen Moment.
+
 ## v0.37.0 – 28.12.2026
 
 - Fast alle Schiffe zeigen jetzt ein Modell aus deinen Spieldateien statt der schematischen Form. Neu sind 67 Rümpfe, darunter Centaurus, Asgard, Vanguard, Reclaimer, Hammerhead, Prospector, MOLE, RAFT, 400i und 600i. Du siehst sie im Schiffsstatus, in der drehbaren Ansicht, auf der Karte und im Overlay.
