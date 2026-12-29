@@ -2,6 +2,15 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.44.0 – 29.12.2026
+
+- **Sprachdatei**: Der Tab führt jetzt kurz durch die Einrichtung. Wähle **LogHauler** oder **MrKraken · StarStrings**, stelle die Optionen ein und prüfe sie an einem Beispielauftrag. Erst der Button unter der Vorschau ändert etwas. Schlägt das Erstellen oder Laden fehl, bleiben deine bisherigen Optionen erhalten.
+- Die aktuelle Installation hat einen eigenen Abschnitt, dort liegt auch **Sprachdatei entfernen**.
+- **3D-Frachtraum**: Bug, Heck, Backbord und Steuerbord sind jetzt beschriftet und drehen sich mit. In der Draufsicht liegt der Bug oben. Die Ausrichtung ist schematisch und kann bei quer eingebauten Rastern abweichen.
+- **Auto-Walk** geht jetzt auch mit **Alt + W**. Es startet, sobald beide Tasten losgelassen sind.
+- **SCMDB**: Ein Button öffnet die Seite, die Schritte für die erste Verbindung stehen im Tab. **Alles noch einmal übertragen** liegt jetzt unter **Fehlen Häkchen auf SCMDB?** und bestätigt den Klick.
+- Alt + W ist im laufenden Spiel noch nicht getestet.
+
 ## v0.43.0 – 29.12.2026
 
 - Neu: **RS-Scanner** unter **Mining**, anfangs aus. LogHauler liest im Scanmodus den RS-Wert vom Bildschirm und nennt die passenden Erze mit der Zahl der Steine. Lege eine Taste für **Scanbereich festlegen** fest, drücke sie im Spiel und ziehe einen Rahmen um die Ziffern, einmal pro Schiff und Auflösung.
