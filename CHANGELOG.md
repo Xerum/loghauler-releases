@@ -2,6 +2,15 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.47.0 – 30.12.2026
+
+- **Hauling → Vorschau** zeigt zwei Beispielaufträge mit Route, Karte und 3D-Frachtraum. Deine echte Route und der Sync bleiben dabei aktiv.
+- Neues Theme **Dark Unicorn**. **Rainbow** gibt es nicht mehr, wer es nutzte, bekommt das Standard-Theme.
+- Die Sternenkarte ist mit hellen Themes besser lesbar. Kartenbeschriftung, Navigation und Hauling-Layout richten sich nach der Schriftgröße.
+- Die Symbole der Seitenleiste bleiben beim Einklappen an ihrem Platz, und die Auswahlfelder in den **Routeneinstellungen** zeigen ihren ganzen Text.
+- **Sicherheit**: LogHauler blockiert jetzt eingeschleuste Skripte, im Desktop-Fenster und im Browser.
+- Diese Änderungen sind im laufenden Spiel noch nicht getestet.
+
 ## v0.46.0 – 30.12.2026
 
 - **Weniger Last beim Spielen**: LogHauler braucht weniger Prozessorzeit. Die Quantum-Leiste im Overlay behält fertige Texte und die Geschwindigkeitskurve, statt sie für jedes Bild neu zu zeichnen. Die Animation läuft so flüssig wie bisher.
