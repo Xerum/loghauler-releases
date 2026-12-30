@@ -2,6 +2,16 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.51.0 – 30.12.2026
+
+- Hauptfenster, Feed und Navigation merken sich ihre Größe und ob sie maximiert waren.
+- Der Standardstil und das RSI-Theme sind jetzt eins. Wer RSI eingestellt hatte, landet automatisch bei **Standard**.
+- **Overlay**: Alle Anzeigen sind kompakter. Die Sprungleiste zeigt Ziel, Tempo und Restzeit, der Geschwindigkeitsgraph entfällt. Unter **Cockpit → Overlay → Quantum-Optionen** wählst du, was zusätzlich erscheint, zum Beispiel Fortschrittsbalken, Reststrecke, Antrieb oder Schiffsmodell.
+- Schiffsstatus und Sprungleiste zeigen eine geschätzte QT-Reichweite. Sie ergibt sich aus Füllstand, Tankgröße und dem Verbrauch des Antriebs aus deinen Spieldateien. Solange dein Antrieb weder eingestellt noch erkannt ist, rechnet LogHauler mit dem serienmäßigen und zeigt **Serie** an.
+- Der Mining-Scan zeigt ein einzelnes Erz mit Symbol. Ein Fragezeichen heißt, dass auch andere Erze möglich sind. Diese stehen unter **Mining**.
+- Auftragsmeldungen zeigen den Ruf je Fraktion in einer eigenen Zeile und heben neue Blueprints hervor. Zuwachs am Höchstrang entfällt. Aufstiege und der fehlende Ruf bis zum nächsten Rang stehen nicht mehr im Overlay.
+- In der Desktop-App samt Neustarts geprüft. Im laufenden Spiel noch ungetestet, die Reichweite wurde nicht mit einem echten Flug verglichen.
+
 ## v0.50.0 – 30.12.2026
 
 - Unter **Cockpit → Übersicht → Filter** kannst du zehn Ereignisarten kombinieren oder mit **Nur** eine einzelne anzeigen. Deine Auswahl bleibt gespeichert.
