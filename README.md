@@ -62,6 +62,8 @@ die Kopfzeile, wie viele Blueprints noch offen sind. Ein Klick darauf öffnet de
 
 ## Ladefolge
 
+Die Route schätzt neben der Flugzeit auch die Abfertigung: 3 Minuten je Halt plus 15 Sekunden pro ein- oder ausgeladener Kiste.
+
 Die Hauling-Route nummeriert die Ladung an jedem Abholort. Verstaue Lieferungen für spätere Stopps zuerst und halte
 die nächsten Lieferungen zugänglich. Die Zahl hinter # bezeichnet den Entladestopp.
 
