@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.50.0 – 30.12.2026
+
+- Unter **Cockpit → Übersicht → Filter** kannst du zehn Ereignisarten kombinieren oder mit **Nur** eine einzelne anzeigen. Deine Auswahl bleibt gespeichert.
+- Suche nach Spielern, Schiffen, Aufträgen oder Blueprints und grenze die Treffer nach Datum und Ortszeit ein. Beim Neuladen werden Suche und Zeitraum zurückgesetzt. Die Sitzungswerte bleiben unverändert.
+- In der Desktop-App mit zwei Fenstergrößen geprüft. Im laufenden Spiel noch ungetestet.
+
 ## v0.49.0 – 30.12.2026
 
 - **Cockpit → Übersicht** meldet deinen Tod und den Verlust eigener oder von dir gesteuerter Fahrzeuge. Bewusstlosigkeit allein zählt nicht.
