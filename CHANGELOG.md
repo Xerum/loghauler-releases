@@ -2,6 +2,11 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.48.1 – 30.12.2026
+
+- Alle Tabs sind jetzt gleich breit, zum Beispiel **Ruf** und **Blueprints**. Übersicht mit Karte, Hauling und Overlay nutzen weiter das ganze Fenster. Der Inhalt springt nicht mehr zur Seite, wenn eine Bildlaufleiste erscheint.
+- Ausgewählte Knöpfe und Karten sehen überall gleich aus, auch in den Themes RSI, Drake und Origin.
+
 ## v0.48.0 – 30.12.2026
 
 - Die Sternenkarte zeigt den **Aaron Halo** und den Ring um **Yela** in ihrer Größe aus deinen Spieldateien. Beim Hineinzoomen erscheinen die Asteroidenfelder an den Lagrange-Punkten. Die einzelnen Brocken sind nur angedeutet.
