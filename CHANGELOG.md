@@ -2,6 +2,15 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.45.0 – 30.12.2026
+
+- **Routenplanung**: Die Berechnung läuft jetzt im Hintergrund, die Seite bleibt auch bei langer Rechenzeit bedienbar. Ändern sich Kapazität, Start oder Aufträge, beginnt die Suche sofort neu.
+- Bei mehreren Abholungen am selben Ort prüft die Suche jetzt auch, welche Aufträge zusammen in eine Fahrt passen. Das kann Fahrten sparen. Bei vielen Aufträgen bleibt die Route eine Näherung.
+- **Abfertigung** ist eine neue Spalte in der Route. LogHauler schätzt 3 Minuten je Halt plus 15 Sekunden pro ein- oder ausgeladener Kiste und rechnet das beim Vergleich der Routen mit. Die Zahl der Kisten richtet sich nach **Max. Kistengröße** im 3D-Frachtraum.
+- Die geschätzten Gesamtzeiten sind dadurch oft länger als bisher, und die Reihenfolge der Stopps kann sich ändern.
+- Die Seite stellt weniger Anfragen an LogHauler und zeichnet die Aufträge nur neu, wenn sich daran etwas geändert hat.
+- Die neue Routenplanung ist im laufenden Spiel noch nicht getestet.
+
 ## v0.44.0 – 29.12.2026
 
 - **Sprachdatei**: Der Tab führt jetzt kurz durch die Einrichtung. Wähle **LogHauler** oder **MrKraken · StarStrings**, stelle die Optionen ein und prüfe sie an einem Beispielauftrag. Erst der Button unter der Vorschau ändert etwas. Schlägt das Erstellen oder Laden fehl, bleiben deine bisherigen Optionen erhalten.
