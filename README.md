@@ -30,7 +30,7 @@ Ein Rechtsklick auf Stationen, Marker und Blueprints öffnet ein Menü mit passe
 Voraussetzungen: Windows 10/11 (64 Bit) mit Microsoft Edge WebView2 Runtime für das Desktop-Fenster. Orte, Entfernungen, Frachtraum, Aufträge, Erze und
 Rezepte liest LogHauler aus dem installierten Spiel.
 
-Das Hauptfenster zu schließen beendet den zugehörigen Dienst. Mit `-NoBrowser` läuft LogHauler im Infobereich. Ohne WebView2 öffnet sich die Browseransicht. Das Desktop-Fenster nutzt ein eigenes Profil. Im Browser gespeicherte Einstellungen und Listen bleiben dort unter http://localhost:8765/ verfügbar, solange LogHauler läuft.
+Hauptfenster, Feed und Navigation merken sich ihre Größe und ob sie maximiert waren. Das Hauptfenster zu schließen beendet den zugehörigen Dienst. Mit `-NoBrowser` läuft LogHauler im Infobereich. Ohne WebView2 öffnet sich die Browseransicht. Das Desktop-Fenster nutzt ein eigenes Profil. Im Browser gespeicherte Einstellungen und Listen bleiben dort unter http://localhost:8765/ verfügbar, solange LogHauler läuft.
 
 Windows SmartScreen warnt eventuell, weil die Exe nicht signiert ist: „Weitere Informationen“ → „Trotzdem ausführen“.
 
@@ -200,6 +200,8 @@ Standort-Taste (Einfg), LogHauler kennt dann deine Position. Stirbst du, entsteh
 am Spiel selbst wird nichts verändert. Der Pfeil braucht die Live-Daten und ein Schiff in Bodennähe, das Spiel muss randlos (Borderless) laufen. Auf Wunsch
 meldet das Overlay auch angenommene und abgeschlossene Aufträge, Ruf und neue Blueprints und zeigt Schiffsstatus, Quantumsprung und den nächsten Stopp.
 Welche Anzeigen erscheinen, wo sie stehen und wie groß sie sind, dazu Akzentfarbe und Deckkraft, stellst du unter „Cockpit“ → „Overlay“ ein.
+Die Sprungleiste zeigt Ziel, Tempo und Restzeit, weitere Werte schaltest du unter „Quantum-Optionen“ zu. Die QT-Reichweite ist eine Schätzung aus
+Füllstand, Tankgröße und Verbrauch des Antriebs. Bei „Serie“ rechnet LogHauler mit dem serienmäßigen Antrieb, nach Umbauten kann der Wert abweichen.
 
 „Code kopieren“ macht aus einem Marker einen kurzen Text, den jemand anderes in sein LogHauler einfügen kann. Der Tab zeigt auch die nächsten Krankenhäuser und Kliniken und auf Nyx I die Außenposten mit Krankenbett.
 
