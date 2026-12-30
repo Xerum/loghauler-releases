@@ -71,6 +71,10 @@ die nächsten Lieferungen zugänglich. Die Zahl hinter # bezeichnet den Entlades
 
 ## Cockpit-Übersicht
 
+Unter **Filter** kombinierst du zehn Ereignisarten oder wählst mit **Nur** eine einzelne aus. Deine Auswahl bleibt gespeichert.
+Suche nach Spielern, Schiffen, Aufträgen oder Blueprints und grenze die Treffer mit **Von** und **Bis** nach Ortszeit ein.
+Beim Neuladen werden Suche und Zeitraum zurückgesetzt. Die Sitzungswerte bleiben unverändert.
+
 Der Feed meldet deinen Tod und den Verlust eigener oder von dir gesteuerter Fahrzeuge. Er kennzeichnet deine Abschüsse.
 **Fremde Abschüsse** sind standardmäßig sichtbar und lassen sich ausblenden. Ursache und Verursacher stehen dabei,
 wenn das Spiel sie für das Fahrzeug meldet. Wer deinen Charakter getötet hat, lässt sich daraus nicht ableiten.
