@@ -9,6 +9,8 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. LogHauler öffn
 Unter **Hauling → 3D-Frachtraum** siehst du einen Beladevorschlag für jeden Halt, als drehbare 3D-Ansicht mit den Frachtkisten aus dem Spiel.
 Bug, Heck, Backbord und Steuerbord sind schematisch beschriftet. Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
 
+Zum Ausprobieren ohne Aufträge zeigt **Hauling → Vorschau** zwei Beispielaufträge mit Route, Karte und Frachtraum.
+
 ## Navigation
 
 - **Cockpit** enthält Übersicht, Marker und Overlay.
