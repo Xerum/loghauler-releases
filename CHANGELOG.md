@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.49.0 – 30.12.2026
+
+- **Cockpit → Übersicht** meldet deinen Tod und den Verlust eigener oder von dir gesteuerter Fahrzeuge. Bewusstlosigkeit allein zählt nicht.
+- Der Feed kennzeichnet deine Abschüsse. Über **Fremde Abschüsse** kannst du Verluste Dritter ausblenden. Wenn das Spiel Angaben dazu liefert, siehst du die Ursache und wem es die Zerstörung zuschreibt. Wer deinen Charakter getötet hat, lässt sich daraus nicht ableiten.
+- Mit gespeicherten Spielprotokollen und in der Desktop-App geprüft. Im laufenden Spiel noch ungetestet.
+
 ## v0.48.1 – 30.12.2026
 
 - Alle Tabs sind jetzt gleich breit, zum Beispiel **Ruf** und **Blueprints**. Übersicht mit Karte, Hauling und Overlay nutzen weiter das ganze Fenster. Der Inhalt springt nicht mehr zur Seite, wenn eine Bildlaufleiste erscheint.
