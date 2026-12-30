@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.48.0 – 30.12.2026
+
+- Die Sternenkarte zeigt den **Aaron Halo** und den Ring um **Yela** in ihrer Größe aus deinen Spieldateien. Beim Hineinzoomen erscheinen die Asteroidenfelder an den Lagrange-Punkten. Die einzelnen Brocken sind nur angedeutet.
+- Schriftgrößen, Abstände, Rundungen, Karten und Knöpfe folgen jetzt in allen Tabs und Themes denselben Stufen. Rückfragen wie „Dieses Profil löschen?“ erscheinen im Stil von LogHauler.
+- **Hauling**: Die Aufträge aktualisieren sich weiter, während du in ein Ortsfeld schreibst, und dein Text bleibt stehen. Ein Klick auf „an Bord“ oder „geliefert“ ist sofort sichtbar. Die Spalten der Route heißen jetzt „Abgeben“ und „Laden“.
+- Noch nicht getestet: mit laufendem Spiel und mit Sync zwischen zwei PCs.
+
 ## v0.47.0 – 30.12.2026
 
 - **Hauling → Vorschau** zeigt zwei Beispielaufträge mit Route, Karte und 3D-Frachtraum. Deine echte Route und der Sync bleiben dabei aktiv.
