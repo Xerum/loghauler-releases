@@ -2,6 +2,15 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.46.0 – 30.12.2026
+
+- **Weniger Last beim Spielen**: LogHauler braucht weniger Prozessorzeit. Die Quantum-Leiste im Overlay behält fertige Texte und die Geschwindigkeitskurve, statt sie für jedes Bild neu zu zeichnen. Die Animation läuft so flüssig wie bisher.
+- **Minimiertes Fenster**: Karten, 3D-Ansichten und Animationen pausieren. Overlay, Töne, Sync und RS-Scanner laufen weiter.
+- Die Seite bündelt ihre Anfragen, und die Karte wird pro Aktualisierung nur noch einmal statt zweimal gezeichnet. Der Ruf wird nur neu berechnet, wenn sich daran etwas geändert hat.
+- Der **RS-Scanner** braucht keine Rechenzeit mehr, wenn er ausgeschaltet ist.
+- **Overlay**: Ein abgeschlossener Auftrag erscheint sofort, sobald die Auszahlung bestätigt ist. Das Schiffsbild für die Quantum-Leiste wird schon beim Einsteigen vorbereitet und ist damit ab Beginn des Sprungs da.
+- Diese Änderungen sind im laufenden Spiel und mit einem echten zweiten PC noch nicht getestet.
+
 ## v0.45.0 – 30.12.2026
 
 - **Routenplanung**: Die Berechnung läuft jetzt im Hintergrund, die Seite bleibt auch bei langer Rechenzeit bedienbar. Ändern sich Kapazität, Start oder Aufträge, beginnt die Suche sofort neu.
