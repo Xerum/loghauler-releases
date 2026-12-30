@@ -71,6 +71,10 @@ die nächsten Lieferungen zugänglich. Die Zahl hinter # bezeichnet den Entlades
 
 ## Cockpit-Übersicht
 
+Der Feed meldet deinen Tod und den Verlust eigener oder von dir gesteuerter Fahrzeuge. Er kennzeichnet deine Abschüsse.
+**Fremde Abschüsse** sind standardmäßig sichtbar und lassen sich ausblenden. Ursache und Verursacher stehen dabei,
+wenn das Spiel sie für das Fahrzeug meldet. Wer deinen Charakter getötet hat, lässt sich daraus nicht ableiten.
+
 „Einstellungen“ → „Speichern unter“ legt ein eigenes Dashboard-Profil an. „Automatisches Layout“ wählt anhand von Auftrag, Schiff und Route
 zwischen Allgemein, Kampf, Mining und Hauling. Zu den Fluginstrumenten gehören Kompass, Höhenmesser und Vertikalgeschwindigkeit.
 Optionale Signaltöne melden neue Blueprints, Auftragsabschlüsse und die Annäherung an ein Navigationsziel unter 1 km.
