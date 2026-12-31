@@ -115,7 +115,7 @@ Gruppe geteilt oder bei einer Teillieferung gekürzt wurde, und rechnet den Ruf 
 
 ## Ruf-Anzeige
 
-Der Tab „Ruf“ zeigt Stufe und Ruf je Fraktion und wie viel bis zur nächsten Stufe fehlt. Das Spiel gibt den Rufstand nicht
+Der Tab „Ruf“ zeigt Stufe und Ruf je Fraktion und wie viel bis zur nächsten Stufe fehlt. Die Fraktionen sind nach Typ gruppiert, ein Klick auf die Überschrift klappt eine Gruppe auf oder zu. Das Spiel gibt den Rufstand nicht
 heraus, deshalb rechnet LogHauler ihn mit:
 
 1. Startwert: in der mobiGlas „REP“ öffnen, eine Fraktion anklicken, kurz warten, bis die Balken stehen, und „Druck“ drücken.
