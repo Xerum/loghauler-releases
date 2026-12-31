@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.54.0 – 31.12.2026
+
+- **Fortschritt → Ruf** ist jetzt nach Typ gruppiert, zum Beispiel Gilde oder Kopfgeldjagd. Ein Klick auf die Gruppenüberschrift klappt die Gruppe auf oder zu, **Alle aufklappen** und **Alle zuklappen** gelten für alle. Jede Überschrift zeigt die Anzahl der Einträge.
+- Einträge ohne Typ stehen am Ende unter **Allgemeiner Ruf**. Diese Gruppe ist anfangs zugeklappt.
+- In schmalen Fenstern lässt sich die Tabelle seitlich verschieben.
+- Mit echten Auftragsdaten in breiter und schmaler Ansicht geprüft. Nach einem Neustart merkt sich LogHauler zugeklappte Gruppen nicht.
+
 ## v0.53.0 – 31.12.2026
 
 - Unter **System → Spielintegration** stehen jetzt alle Tastenkürzel, auch die beiden des RS-Scanners. **Tastenkürzel bearbeiten** unter **Mining** führt dorthin. Deine Tasten bleiben erhalten.
