@@ -219,7 +219,7 @@ Die Positionen bleiben auf deinem PC (`data\locate.json`), außer du gibst selbs
 - Hält W gedrückt, wenn **du** Auto-Walk unter „System → Spielintegration“ eingerichtet hast (anfangs aus) und die gewählte Taste drückst. Ein zweiter Druck, W, S, Esc,
   Enter, Tab oder ein Fensterwechsel beendet das. Live-Daten spielen dabei keine Rolle. Ob CIG solche Hilfen erlaubt, ist nicht geklärt, Nutzung auf eigenes Risiko.
 - Schickt `/showlocation` in den Spielchat, wenn **du** die Standort-Taste (Einfg) drückst, nur wenn Star Citizen im Vordergrund ist. Solange das Spiel
-  läuft, werden kurze Texte in der Zwischenablage auf Koordinaten geprüft, alles andere wird ignoriert. Abschalten unter „System → Spielintegration“ → „Standort-Taste: Aus“.
+  läuft, werden kurze Texte in der Zwischenablage auf Koordinaten geprüft, alles andere wird ignoriert. Abschalten unter „System → Spielintegration“ → „Standort aktualisieren“ → „Aus“.
 - Die Texterkennung läuft lokal über Windows. Netzwerk: GitHub (StarStrings, neue LogHauler-Versionen) und, nur im Sync-Modus,
   ntfy.sh (Ende-zu-Ende verschlüsselt).
 
