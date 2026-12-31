@@ -182,7 +182,7 @@ LogHauler kann die offizielle Telemetry API des Spiels lesen: Die Route startet 
 Stopp, Ankunftszeit beim Quantumsprung und der Laderaum deines Schiffs als Vorschlag.
 
 1. Im Spiel unter Optionen → Comms, FOIP, VR & Head Tracking „Game Telemetry“ auf „Yes“ stellen und die Passphrase kopieren.
-2. Auf der LogHauler-Seite oben „Live“ öffnen, einfügen und „Verbinden“ klicken.
+2. System → Spielintegration öffnen oder oben auf „Live“ klicken, einfügen und „Verbinden“ klicken.
 
 Bleibt die Anzeige auf „Spiel sendet nichts“, die Option im Spiel einmal aus- und wieder einschalten. Das Spiel liefert nur den gerade
 getrackten Auftrag und nicht alle Ziele; die Verträge kommen deshalb weiter aus dem `Game.log` und den Screenshots.
@@ -216,10 +216,10 @@ Die Positionen bleiben auf deinem PC (`data\locate.json`), außer du gibst selbs
   `data\Localization\english\global.ini` und `g_language` in der `user.cfg`.
 - Drückt direkt nach dem Annehmen eines Vertrags mit fehlenden Abholorten einmal „Druck“ (Screenshot im Spiel),
   nur wenn Star Citizen im Vordergrund ist. Abschalten mit `-NoAutoShot`.
-- Hält W gedrückt, wenn **du** Auto-Walk unter „Live“ eingerichtet hast (anfangs aus) und die gewählte Taste drückst. Ein zweiter Druck, W, S, Esc,
+- Hält W gedrückt, wenn **du** Auto-Walk unter „System → Spielintegration“ eingerichtet hast (anfangs aus) und die gewählte Taste drückst. Ein zweiter Druck, W, S, Esc,
   Enter, Tab oder ein Fensterwechsel beendet das. Live-Daten spielen dabei keine Rolle. Ob CIG solche Hilfen erlaubt, ist nicht geklärt, Nutzung auf eigenes Risiko.
 - Schickt `/showlocation` in den Spielchat, wenn **du** die Standort-Taste (Einfg) drückst, nur wenn Star Citizen im Vordergrund ist. Solange das Spiel
-  läuft, werden kurze Texte in der Zwischenablage auf Koordinaten geprüft, alles andere wird ignoriert. Abschalten unter „Live“ → „Standort-Taste: Aus“.
+  läuft, werden kurze Texte in der Zwischenablage auf Koordinaten geprüft, alles andere wird ignoriert. Abschalten unter „System → Spielintegration“ → „Standort-Taste: Aus“.
 - Die Texterkennung läuft lokal über Windows. Netzwerk: GitHub (StarStrings, neue LogHauler-Versionen) und, nur im Sync-Modus,
   ntfy.sh (Ende-zu-Ende verschlüsselt).
 
