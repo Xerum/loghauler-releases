@@ -2,6 +2,12 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.52.0 – 31.12.2026
+
+- Neue Seite **System → Spielintegration**: Live-Verbindung zum Spiel, Routenstart, Auto-Walk und Standort-Taste haben jetzt eine eigene Seite statt eines kleinen Menüs. Ein Klick auf **Live** oben öffnet sie. Deine Einstellungen bleiben erhalten.
+- Das Festlegen der Auto-Walk-Taste endet, sobald du den Tab wechselst.
+- In der Desktop-App geprüft. Im laufenden Spiel noch ungetestet.
+
 ## v0.51.0 – 30.12.2026
 
 - Hauptfenster, Feed und Navigation merken sich ihre Größe und ob sie maximiert waren.
