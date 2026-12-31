@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.53.0 – 31.12.2026
+
+- Unter **System → Spielintegration** stehen jetzt alle Tastenkürzel, auch die beiden des RS-Scanners. **Tastenkürzel bearbeiten** unter **Mining** führt dorthin. Deine Tasten bleiben erhalten.
+- Jedes Kürzel zeigt die aktuelle Taste, daneben **Ändern** und **Aus**. Die Standort-Taste heißt dort jetzt **Standort aktualisieren** und erklärt, was sie macht.
+- Ist deine Passphrase gespeichert, zeigt LogHauler das an, auch wenn das Spiel aus ist. Das Eingabefeld erscheint erst nach einem Klick auf **Passphrase ändern**. Klappt das Speichern nicht, siehst du eine Meldung.
+- In der Desktop-App geprüft. Im laufenden Spiel noch ungetestet.
+
 ## v0.52.0 – 31.12.2026
 
 - Neue Seite **System → Spielintegration**: Live-Verbindung zum Spiel, Routenstart, Auto-Walk und Standort-Taste haben jetzt eine eigene Seite statt eines kleinen Menüs. Ein Klick auf **Live** oben öffnet sie. Deine Einstellungen bleiben erhalten.
