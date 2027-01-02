@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.55.0 – 02.01.2027
+
+- **Hauling → Angebot prüfen** vergleicht deine Route mit und ohne neuen Auftrag. Stell Start und Kapazität ein, aktiviere unter **Cockpit → Overlay** die Meldungen und drücke **Druck**, wenn **Accept Offer** sichtbar ist. Der angezeigte Stundenlohn bezieht sich auf die zusätzliche Zeit für das Angebot.
+- Das Ziel liegt anfangs bei 120.000 aUEC/h. Grün bedeutet, dass du dein Ziel erreichst, Gelb mindestens 80 % und Rot weniger. Weiß erscheint, wenn Angaben fehlen oder sich die Zusatzzeit nicht schätzen lässt. Du kannst die Werte korrigieren und erneut vergleichen. Ob du annimmst, entscheidest du selbst.
+- **Mining → Raffinerie** zeigt Ertrag, Kosten und Restzeit. Trag einen Auftrag ein oder lies den letzten Spiel-Screenshot ein. Das Overlay kann dich bei Ablauf des Timers benachrichtigen. Bei ausgeschaltetem Sync kannst du die Abholung in deine Route aufnehmen. Die Materialliste zeigt erwartete Erträge getrennt vom Bestand.
+- In der Desktop-App und mit zwei echten Hauling-Screenshots geprüft. Die Raffinerie-Erkennung wurde nur mit Beispielbildern getestet. Die neuen Overlay-Meldungen sind im Spiel noch ungeprüft.
+
 ## v0.54.0 – 31.12.2026
 
 - **Fortschritt → Ruf** ist jetzt nach Typ gruppiert, zum Beispiel Gilde oder Kopfgeldjagd. Ein Klick auf die Gruppenüberschrift klappt die Gruppe auf oder zu, **Alle aufklappen** und **Alle zuklappen** gelten für alle. Jede Überschrift zeigt die Anzahl der Einträge.
