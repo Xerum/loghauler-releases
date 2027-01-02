@@ -6,6 +6,12 @@ Reihenfolge der Stopps unter Berücksichtigung deines Laderaums. LogHauler öffn
 
 **[⬇ Neueste Version herunterladen](../../releases/latest)** (`LogHauler.exe`, ca. 57 MB, .NET ist enthalten)
 
+Unter **Hauling → Angebot prüfen** vergleichst du die Route mit und ohne neuen Auftrag. Stell Start und Kapazität ein,
+aktiviere die Meldungen unter **Cockpit → Overlay** und drücke im Angebot bei sichtbarem „Accept Offer“ einmal **Druck**.
+Die Farbe zeigt, wie viel dir die zusätzliche Flug- und Ladezeit einbringt. Grün bedeutet, dass du dein Stundenziel erreichst,
+Gelb mindestens 80 % und Rot weniger. Weiß weist auf fehlende Angaben oder eine unklare Zusatzzeit hin.
+Prüfe die erkannten Werte vor der Annahme. Du kannst sie korrigieren und erneut vergleichen.
+
 Unter **Hauling → 3D-Frachtraum** siehst du einen Beladevorschlag für jeden Halt, als drehbare 3D-Ansicht mit den Frachtkisten aus dem Spiel.
 Bug, Heck, Backbord und Steuerbord sind schematisch beschriftet. Die Farben zeigen die Lieferziele. Die Frachtraster stammen aus dem Spiel, Kistengrößen und Positionen sind geschätzt.
 
@@ -145,6 +151,10 @@ scmdb.net (dort im Profil „Export JSON“). Einträge lassen sich aus dem Kata
 Die **Materialliste** im selben Tab zählt zusammen, was du zum Herstellen brauchst, und zeigt, wo es die Erze gibt. Was du schon hast, trägst du selbst ein.
 
 ## Mining
+
+Unter **Mining → Raffinerie** kannst du Ertrag, Kosten und Restzeit eintragen oder den letzten Spiel-Screenshot einlesen.
+Prüfe die Angaben vor dem Speichern. Das Overlay kann dich an fertige Aufträge erinnern. Bei ausgeschaltetem Sync
+kannst du die Abholung in deine Route übernehmen. Die Materialliste zeigt erwartete Erträge getrennt vom Bestand.
 
 Der Tab „Mining“ nennt zum Scanwert das Erz und die Zahl der Steine und zeigt, wo es welches Erz gibt. Edelsteine für den Abbau von Hand oder mit dem
 Fahrzeug haben alle denselben Scanwert und lassen sich nicht unterscheiden.
