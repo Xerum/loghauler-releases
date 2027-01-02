@@ -2,6 +2,13 @@
 
 Alle Versionen von LogHauler, die neueste oben.
 
+## v0.56.0 – 02.01.2027
+
+- **Mining → Raffinerie → Letzten Screenshot lesen** trennt jetzt die Aufträge am englischen Terminal. Wähle einen Auftrag und prüfe Materialien und Erträge am vergrößerten Bildausschnitt. Speichere jeden Auftrag vor dem Wechsel zum nächsten.
+- Du kannst SCU oder cSCU eingeben. Beim Speichern rechnet LogHauler 100 cSCU in 1 SCU um. Es liest die Spalte Yield und weist auf fehlende Mengen oder Abweichungen von einer erkannten Endsumme hin.
+- Bei Setup speicherst du beim Bestätigen im Spiel. Bei Processing zählt die Restzeit ab dem Screenshot. Completed erscheint als abholbereit.
+- In der Desktop-App und mit drei veröffentlichten Terminal-Screenshots geprüft. Kleine Zahlen und verdeckte Zeilen können fehlen oder falsch erkannt werden. Der Import ist im laufenden Spiel noch ungeprüft.
+
 ## v0.55.0 – 02.01.2027
 
 - **Hauling → Angebot prüfen** vergleicht deine Route mit und ohne neuen Auftrag. Stell Start und Kapazität ein, aktiviere unter **Cockpit → Overlay** die Meldungen und drücke **Druck**, wenn **Accept Offer** sichtbar ist. Der angezeigte Stundenlohn bezieht sich auf die zusätzliche Zeit für das Angebot.
