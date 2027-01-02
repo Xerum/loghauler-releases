@@ -153,7 +153,9 @@ Die **Materialliste** im selben Tab zählt zusammen, was du zum Herstellen brauc
 ## Mining
 
 Unter **Mining → Raffinerie** kannst du Ertrag, Kosten und Restzeit eintragen oder den letzten Spiel-Screenshot einlesen.
-Prüfe die Angaben vor dem Speichern. Das Overlay kann dich an fertige Aufträge erinnern. Bei ausgeschaltetem Sync
+Wähle bei mehreren Aufträgen die passende Spalte des englischen Terminals. Prüfe die Mengen aus **Yield** im Bildausschnitt
+und ergänze fehlende Werte. 100 cSCU entsprechen 1 SCU. Speichere den Auftrag vor dem Wechsel zur nächsten Spalte.
+Das Overlay kann dich an fertige Aufträge erinnern. Bei ausgeschaltetem Sync
 kannst du die Abholung in deine Route übernehmen. Die Materialliste zeigt erwartete Erträge getrennt vom Bestand.
 
 Der Tab „Mining“ nennt zum Scanwert das Erz und die Zahl der Steine und zeigt, wo es welches Erz gibt. Edelsteine für den Abbau von Hand oder mit dem
